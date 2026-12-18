@@ -14,6 +14,10 @@
 #include "config.h"
 #include <syncengine.h>
 
+#ifndef Q_OS_WIN
+#include <unistd.h>
+#endif
+
 using namespace OCC;
 
 namespace {
@@ -87,6 +91,7 @@ void markForDehydration(FakeFolder &folder, const QByteArray &path)
 QSharedPointer<Vfs> setupVfs(FakeFolder &folder)
 {
     auto suffixVfs = QSharedPointer<Vfs>(createVfsFromPlugin(Vfs::WithSuffix).release());
+    ENFORCE(suffixVfs, "the suffix VFS plugin could not be loaded");
     folder.switchToVfs(suffixVfs);
 
     // Using this directly doesn't recursively unpin everything and instead leaves
@@ -107,7 +112,38 @@ private Q_SLOTS:
         OCC::Logger::instance()->setLogDebug(true);
 
         QStandardPaths::setTestModeEnabled(true);
+#ifdef Q_OS_MACOS
+        // The suffix VFS plugin is in the build output directory, not in the test bundle.
+        QCoreApplication::addLibraryPath(QStringLiteral(OWNCLOUD_BIN_PATH));
+#endif
     }
+
+#ifndef Q_OS_WIN
+    void testUnreadablePlaceholderKeepsServerFile()
+    {
+        if (geteuid() == 0) {
+            QSKIP("Needs a non root user so lstat() fails inside an unsearchable directory");
+        }
+
+        FakeFolder fakeFolder{FileInfo()};
+        setupVfs(fakeFolder);
+        fakeFolder.remoteModifier().mkdir("A");
+        fakeFolder.remoteModifier().insert("A/a1", 64);
+        QVERIFY(fakeFolder.syncOnce());
+        QVERIFY(fakeFolder.currentLocalState().find("A/a1" DVSUFFIX));
+
+        const auto folderPath = fakeFolder.localPath() + QStringLiteral("A");
+        QVERIFY(QFile::setPermissions(folderPath, QFileDevice::ReadOwner));
+        ItemCompletedSpy completeSpy(fakeFolder);
+
+        fakeFolder.syncOnce();
+
+        QFile::setPermissions(folderPath, QFileDevice::ReadOwner | QFileDevice::WriteOwner | QFileDevice::ExeOwner);
+
+        QVERIFY(fakeFolder.currentRemoteState().find("A/a1"));
+        QCOMPARE(completeSpy.findItem("A/a1")->_instruction, CSYNC_INSTRUCTION_IGNORE);
+    }
+#endif
 
     void testVirtualFileLifecycle_data()
     {
