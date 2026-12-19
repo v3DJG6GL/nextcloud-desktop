@@ -16,6 +16,8 @@
 #include <QtTest>
 
 #include "accountstate.h"
+#include "common/syncjournaldb.h"
+#include "common/syncjournalfilerecord.h"
 #include "common/vfs.h"
 #include "csync/csync_exclude.h"
 #include "folder.h"
@@ -51,6 +53,39 @@ public:
     }
 
     QHash<QString, PinState> pinStates;
+};
+
+class StopTrackingVfs : public VfsOff
+{
+public:
+    struct Calls {
+        bool stopped = false;
+        bool placeholderCheckedWhileRunning = false;
+    };
+
+    explicit StopTrackingVfs(std::shared_ptr<Calls> calls)
+        : _calls(std::move(calls))
+    {
+    }
+
+    [[nodiscard]] Mode mode() const override
+    {
+        return WithSuffix;
+    }
+
+    void stop() override
+    {
+        _calls->stopped = true;
+    }
+
+    bool isDehydratedPlaceholder(const QString &) override
+    {
+        _calls->placeholderCheckedWhileRunning |= !_calls->stopped;
+        return true;
+    }
+
+private:
+    std::shared_ptr<Calls> _calls;
 };
 } // namespace
 
@@ -153,6 +188,40 @@ private Q_SLOTS:
         } else {
             QVERIFY(trackingVfs->pinStates.isEmpty());
         }
+    }
+
+    void testDisablingVirtualFilesStopsThemBeforeRemovingPlaceholders()
+    {
+        const auto root = QTemporaryDir{};
+        QVERIFY(root.isValid());
+        auto placeholder = QFile(root.filePath(u"placeholder"_s));
+        QVERIFY(placeholder.open(QIODevice::WriteOnly));
+        placeholder.close();
+
+        auto account = Account::create();
+        account->setUrl(QUrl(u"http://localhost"_s));
+        const auto accountState = AccountStatePtr(new AccountState(account));
+        auto definition = FolderDefinition{};
+        definition.localPath = root.path();
+        definition.targetPath = u"/"_s;
+        definition.virtualFilesMode = Vfs::WithSuffix;
+        definition.journalPath = u".sync_test.db"_s;
+        const auto calls = std::make_shared<StopTrackingVfs::Calls>();
+        auto folder = Folder(definition, accountState.data(), std::make_unique<StopTrackingVfs>(calls));
+        auto record = SyncJournalFileRecord{};
+        record._path = "placeholder";
+        record._type = ItemTypeVirtualFile;
+        record._etag = "etag";
+        record._fileId = "id";
+        record._remotePerm = RemotePermissions::fromDbValue("W");
+        record._modtime = 1;
+        QVERIFY(folder.journalDb()->setFileRecord(record));
+
+        folder.setVirtualFilesEnabled(false);
+
+        QVERIFY(!placeholder.exists());
+        QVERIFY(calls->stopped);
+        QVERIFY(!calls->placeholderCheckedWhileRunning);
     }
 
     void test_sidebarDisplayName()
