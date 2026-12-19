@@ -916,9 +916,10 @@ void Folder::setVirtualFilesEnabled(bool enabled)
 
     if (newMode != _definition.virtualFilesMode) {
         // TODO: Must wait for current sync to finish!
-        SyncEngine::wipeVirtualFiles(path(), _journal, *_vfs);
-
+        // Stopped first, so removing the placeholders does not go through a virtual file system
+        // that could wait for this thread to download a file.
         _vfs->stop();
+        SyncEngine::wipeVirtualFiles(path(), _journal, *_vfs);
         _vfs->unregisterFolder();
 
         disconnect(_vfs.data(), nullptr, this, nullptr);
