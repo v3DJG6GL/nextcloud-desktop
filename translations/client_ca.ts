@@ -59,7 +59,7 @@
     <message>
         <location filename="../src/gui/wizard/qml/AccountWizardWindow.qml" line="320"/>
         <source>Sign up</source>
-        <translation>Registra&apos;t</translation>
+        <translation>Registreu-vos</translation>
     </message>
     <message>
         <location filename="../src/gui/wizard/qml/AccountWizardWindow.qml" line="332"/>
@@ -385,7 +385,7 @@
     <message>
         <location filename="../src/gui/tray/CallNotificationDialog.qml" line="170"/>
         <source>Talk notification caller avatar</source>
-        <translation>Avatar de trucades de notificació de Converses</translation>
+        <translation>Notificació de Converses: avatar de qui truca</translation>
     </message>
     <message>
         <location filename="../src/gui/tray/CallNotificationDialog.qml" line="229"/>
@@ -675,7 +675,7 @@
         <location filename="../src/gui/filedetails/FileDetailsPage.qml" line="230"/>
         <source>Sharing</source>
         <extracomment>Name of the Sharing feature.</extracomment>
-        <translation>S&apos;està compartint</translation>
+        <translation>Compartició</translation>
     </message>
 </context>
 <context>
@@ -808,7 +808,7 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="799"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="747"/>
         <source>Assistant</source>
         <translation>Assistent</translation>
     </message>
@@ -1166,7 +1166,7 @@ Wait for the new sync, then encrypt it.</source>
     <message>
         <location filename="../src/gui/accountsettings.cpp" line="794"/>
         <source>Enable virtual file support %1 …</source>
-        <translation>Habilitar el suport de fitxer virtual % 1…</translation>
+        <translation>Habilitar el suport de fitxer virtual %1…</translation>
     </message>
     <message>
         <location filename="../src/gui/accountsettings.cpp" line="794"/>
@@ -1297,7 +1297,7 @@ Aquesta acció anul·larà qualsevol sincronització en execució.</translation>
     </message>
     <message>
         <location filename="../src/gui/accountsettings.cpp" line="1529"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="749"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="698"/>
         <source>Log in</source>
         <translation>Inicia la sessió</translation>
     </message>
@@ -1639,108 +1639,108 @@ Aquesta acció anul·larà qualsevol sincronització en execució.</translation>
         <translation>S&apos;ha connectat el compte.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1347"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1348"/>
         <source>Will require %1 of storage</source>
         <translation>Requerirà %1 d&apos;emmagatzematge</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1530"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1531"/>
         <source>%1 free space</source>
         <comment>%1 gets replaced with the size and a matching unit. Example: 3 MB or 5 GB</comment>
         <translation>Espai lliure: %1</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1540"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1541"/>
         <source>There isn&apos;t enough free space in the local folder!</source>
         <translation>No hi ha prou espai lliure a la carpeta local!</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1557"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1558"/>
         <source>Please choose a local sync folder.</source>
         <translation>Trieu una carpeta de sincronització local.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1562"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1563"/>
         <source>Please choose an empty local sync folder.</source>
         <translation>Trieu una carpeta de sincronització local buida.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1627"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1628"/>
         <source>Could not create local folder %1</source>
         <translation>No s&apos;ha pogut crear la carpeta local %1</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1641"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1642"/>
         <source>Checking remote folder</source>
         <translation>S&apos;està comprovant la carpeta remota</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1687"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1688"/>
         <source>No remote folder specified!</source>
         <translation>No s&apos;ha especificat cap carpeta remota!</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1697"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1698"/>
         <source>Error: %1</source>
         <translation>Error: %1</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1703"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1704"/>
         <source>Creating remote folder</source>
         <translation>S&apos;està creant la carpeta remota</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1722"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1723"/>
         <source>The folder creation resulted in HTTP error code %1</source>
         <translation>La creació de la carpeta ha generat el codi d&apos;error HTTP %1</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1724"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1725"/>
         <source>The remote folder creation failed because the provided credentials are wrong. Please go back and check your credentials.</source>
         <translation>No s&apos;ha pogut crear la carpeta remota perquè les credencials proporcionades no són correctes. Torneu enrere i comproveu les credencials.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1726"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1727"/>
         <source>Remote folder %1 creation failed with error &lt;tt&gt;%2&lt;/tt&gt;.</source>
         <translation>No s&apos;ha pogut crear la carpeta remota %1; s&apos;ha produït l&apos;error &lt;tt&gt;%2&lt;/tt&gt;.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1776"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1777"/>
         <source>Account setup failed while creating the sync folder.</source>
         <translation>La configuració del compte ha fallat en crear la carpeta de sincronització.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1788"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1789"/>
         <source>Could not create the sync folder.</source>
         <translation>No s&apos;ha pogut crear la carpeta de sincronització.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1894"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1899"/>
         <source>Local Sync Folder</source>
         <translation>Carpeta de sincronització local</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2174"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2184"/>
         <source>Select a certificate</source>
         <translation>Seleccioneu un certificat</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2181"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2191"/>
         <source>Certificate files (*.p12 *.pfx)</source>
         <translation>Fitxers de certificat (*.p12 *.pfx)</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2194"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2204"/>
         <source>Could not access the selected certificate file.</source>
         <translation>No s&apos;ha pogut accedir al fitxer de certificat seleccionat.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2199"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2209"/>
         <source>The selected certificate file is empty.</source>
         <translation>El fitxer de certificat seleccionat és buit.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2233"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2243"/>
         <source>Could not load certificate. Maybe wrong password?</source>
         <translation>No s&apos;ha pogut carregar el certificat. Potser la contrasenya no és correcta?</translation>
     </message>
@@ -2101,7 +2101,7 @@ Aquesta acció anul·larà qualsevol sincronització en execució.</translation>
     <message>
         <location filename="../src/libsync/bulkpropagatorjob.cpp" line="371"/>
         <source>File %1 has invalid modification time. Do not upload to the server.</source>
-        <translation>El fitxer %1 té una hora de modificació no vàlida. No la pugis al servidor.</translation>
+        <translation>El fitxer %1 té una hora de modificació no vàlida. No el pugis al servidor.</translation>
     </message>
     <message>
         <location filename="../src/libsync/bulkpropagatorjob.cpp" line="384"/>
@@ -2153,27 +2153,27 @@ Aquesta acció anul·larà qualsevol sincronització en execució.</translation>
         <translation>No s&apos;ha pogut canviar el nom del fitxer. Assegureu-vos que esteu connectat al servidor.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="162"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="163"/>
         <source>You don&apos;t have the permission to rename this file. Please ask the author of the file to rename it.</source>
         <translation>No teniu permís per a canviar el nom d&apos;aquest fitxer. Demaneu a l&apos;autor del fitxer que en canviï el nom.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="169"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="170"/>
         <source>Failed to fetch permissions with error %1</source>
         <translation>No s&apos;han pogut obtenir els permisos. Error: %1</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="190"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="191"/>
         <source>Filename contains leading and trailing spaces.</source>
         <translation>El nom del fitxer conté espais inicials i finals.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="193"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="194"/>
         <source>Filename contains leading spaces.</source>
         <translation>El nom del fitxer conté espais inicials.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="196"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="197"/>
         <source>Filename contains trailing spaces.</source>
         <translation>El nom del fitxer conté espais finals.</translation>
     </message>
@@ -2458,23 +2458,23 @@ Aquesta acció anul·larà qualsevol sincronització en execució.</translation>
 <context>
     <name>OCC::ConnectionValidator</name>
     <message>
-        <location filename="../src/gui/connectionvalidator.cpp" line="48"/>
+        <location filename="../src/gui/connectionvalidator.cpp" line="50"/>
         <source>No %1 account configured</source>
         <comment>The placeholder will be the application name. Please keep it</comment>
         <translation>No s&apos;ha configurat cap compte del %1</translation>
     </message>
     <message>
-        <location filename="../src/gui/connectionvalidator.cpp" line="191"/>
+        <location filename="../src/gui/connectionvalidator.cpp" line="193"/>
         <source>Timeout</source>
         <translation>S&apos;ha esgotat el temps d&apos;espera</translation>
     </message>
     <message>
-        <location filename="../src/gui/connectionvalidator.cpp" line="175"/>
+        <location filename="../src/gui/connectionvalidator.cpp" line="177"/>
         <source>Authentication error: Either username or password are wrong.</source>
         <translation>Error d&apos;autenticació: el nom d&apos;usuari o la contrasenya són incorrectes.</translation>
     </message>
     <message>
-        <location filename="../src/gui/connectionvalidator.cpp" line="263"/>
+        <location filename="../src/gui/connectionvalidator.cpp" line="265"/>
         <source>The provided credentials are not correct</source>
         <translation>Les credencials proporcionades no són correctes</translation>
     </message>
@@ -2814,6 +2814,36 @@ This can be an issue with your OpenSSL libraries.</source>
         <comment>years elapsed since file last modified</comment>
         <translation><numerusform>fa %1 any</numerusform><numerusform>fa %1 anys</numerusform></translation>
     </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="174"/>
+        <source>Syncing</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="176"/>
+        <source>Synced with warnings</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="178"/>
+        <source>Synced</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="180"/>
+        <source>Sync error</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="182"/>
+        <source>Excluded from sync</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
     <message numerus="yes">
         <location filename="../src/gui/filedetails/filedetails.cpp" line="163"/>
         <source>Locked by %1 - Expires in %2 minute(s)</source>
@@ -2824,34 +2854,35 @@ This can be an issue with your OpenSSL libraries.</source>
 <context>
     <name>OCC::Flow2Auth</name>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="216"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="279"/>
         <source>Please sign in as %1 to reconnect this account.</source>
         <extracomment>%1 is the login name saved for the existing account.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Inicieu la sessió com a %1 per a tornar a connectar aquest compte.</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="259"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="309"/>
         <source>The returned server URL does not start with HTTPS despite the login URL started with HTTPS. Login will not be possible because this might be a security issue. Please contact your administrator.</source>
         <translation>L&apos;URL del servidor retornada no comença amb HTTPS, tot i que l&apos;URL d&apos;inici de sessió començava amb HTTPS. No serà possible iniciar la sessió perquè podria ser un problema de seguretat. Poseu-vos en contacte amb l&apos;administrador.</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="270"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="320"/>
         <source>The server is temporarily unavailable because it is in maintenance mode. Please try again once maintenance has finished.</source>
         <translation>El servidor no està disponible temporalment perquè es troba en mode de manteniment. Torneu-ho a provar quan hagi acabat el manteniment.</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="274"/>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="282"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="273"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="324"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="332"/>
         <source>An unexpected error occurred when trying to access the server. Please try to access it again later or contact your server administrator if the issue continues.</source>
         <translation>S&apos;ha produït un error inesperat en intentar accedir al servidor. Torneu-ho a provar més tard o poseu-vos en contacte amb l&apos;administrador del servidor si el problema continua.</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="287"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="337"/>
         <source>We couldn&apos;t parse the server response. Please try connecting again later or contact your server administrator if the issue continues.</source>
         <translation>No s&apos;ha pogut analitzar la resposta del servidor. Torneu a provar de connectar-vos més tard o poseu-vos en contacte amb l&apos;administrador del servidor si el problema continua.</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="291"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="341"/>
         <source>The server did not reply with the expected data. Please try connecting again later or contact your server administrator if the issue continues.</source>
         <translation>El servidor no ha respost amb les dades esperades. Torneu a provar de connectar-vos més tard o poseu-vos en contacte amb l&apos;administrador del servidor si el problema continua.</translation>
     </message>
@@ -3674,12 +3705,12 @@ Per a usuaris avançats: aquest problema pot estar relacionat amb diversos fitxe
     <message>
         <location filename="../src/gui/generalsettings.cpp" line="67"/>
         <source>Your system may still start %1 automatically, for example through D-Bus activation or a systemd user service.</source>
-        <translation type="unfinished"/>
+        <translation>És possible que el sistema encara iniciï %1 automàticament, per exemple, mitjançant l&apos;activació per D-Bus o un servei d&apos;usuari del systemd.</translation>
     </message>
     <message>
         <location filename="../src/gui/generalsettings.cpp" line="72"/>
         <source>Learn more</source>
-        <translation type="unfinished"/>
+        <translation>Més informació</translation>
     </message>
     <message>
         <location filename="../src/gui/generalsettings.cpp" line="196"/>
@@ -3789,117 +3820,121 @@ Per a usuaris avançats: aquest problema pot estar relacionat amb diversos fitxe
 <context>
     <name>OCC::Gui::Sharing::SharingController</name>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="172"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="177"/>
         <source>The server did not generate a valid public-link identifier.</source>
         <translation>El servidor no ha generat un identificador d&apos;enllaç públic vàlid.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="178"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="181"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="172"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="183"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="186"/>
         <source>Could not create the public link.</source>
         <translation>No s&apos;ha pogut crear l&apos;enllaç públic.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="217"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="222"/>
         <source>Could not retrieve the internal link.</source>
         <translation>No s&apos;ha pogut obtenir l&apos;enllaç intern.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="263"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="268"/>
         <source>The server returned an invalid share.</source>
         <translation>El servidor ha retornat una compartició no vàlida.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="272"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="275"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="277"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="280"/>
         <source>Could not create the share.</source>
         <translation>No s&apos;ha pogut crear la compartició.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="320"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="324"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="325"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="329"/>
         <source>Could not delete the share.</source>
         <translation>No s&apos;ha pogut suprimir la compartició.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="353"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="356"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="763"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="766"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="351"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="363"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="366"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="772"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="785"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="788"/>
         <source>Could not add the recipient.</source>
         <translation>No s&apos;ha pogut afegir el destinatari.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="384"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="387"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="394"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="397"/>
         <source>Could not remove the recipient.</source>
         <translation>No s&apos;ha pogut treure el destinatari.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="412"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="422"/>
         <source>The server did not generate a valid sharing link.</source>
         <translation>El servidor no ha generat un enllaç de compartició vàlid.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="423"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="426"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="433"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="436"/>
         <source>Could not update the sharing link.</source>
         <translation>No s&apos;ha pogut actualitzar l&apos;enllaç de compartició.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="431"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="434"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="441"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="444"/>
         <source>Could not generate a sharing link.</source>
         <translation>No s&apos;ha pogut generar un enllaç de compartició.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="464"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="472"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="571"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="579"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="474"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="482"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="581"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="589"/>
         <source>Could not update the permissions.</source>
         <translation>No s&apos;han pogut actualitzar els permisos.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="528"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="536"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="538"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="546"/>
         <source>Could not update the recipient permissions.</source>
         <translation>No s&apos;han pogut actualitzar els permisos del destinatari.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="612"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="616"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="622"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="626"/>
         <source>Could not update the sharing setting.</source>
         <translation>No s&apos;ha pogut actualitzar el paràmetre de compartició.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="666"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="683"/>
         <source>The server did not activate the share.</source>
         <translation>El servidor no ha activat la compartició.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="669"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="672"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="670"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="686"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="689"/>
         <source>Could not send the share.</source>
         <translation>No s&apos;ha pogut enviar la compartició.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="713"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="723"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="750"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="757"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="774"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="730"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="740"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="767"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="779"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="796"/>
         <source>The newly created share is no longer available.</source>
         <translation>La compartició que s&apos;acaba de crear ja no està disponible.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="735"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="738"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="752"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="755"/>
         <source>Could not attach the item to the share.</source>
         <translation>No s&apos;ha pogut adjuntar l&apos;element a la compartició.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="834"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="856"/>
         <source>Could not save all changes to the share.</source>
         <translation>No s&apos;han pogut desar tots els canvis a la compartició.</translation>
     </message>
@@ -3910,6 +3945,11 @@ Per a usuaris avançats: aquest problema pot estar relacionat amb diversos fitxe
         <location filename="../src/gui/creds/httpcredentialsgui.cpp" line="53"/>
         <source>Please enter %1 password:&lt;br&gt;&lt;br&gt;Username: %2&lt;br&gt;Account: %3&lt;br&gt;</source>
         <translation>Introduïu la contrasenya de %1:&lt;br&gt;&lt;br&gt;Nom d&apos;usuari: %2&lt;br&gt;Compte: %3&lt;br&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/creds/httpcredentialsgui.cpp" line="67"/>
+        <source>Could not read the saved password: &quot;%1&quot;</source>
+        <translation>No s&apos;ha pogut llegir la contrasenya desada: «%1»</translation>
     </message>
     <message>
         <location filename="../src/gui/creds/httpcredentialsgui.cpp" line="67"/>
@@ -4336,40 +4376,6 @@ No es pot tornar a una versió anterior immediatament: per a passar d&apos;estab
         <location filename="../src/gui/legalnotice.cpp" line="50"/>
         <source>&lt;p&gt;Licensed under the GNU General Public License (GPL) Version 2.0 or any later version.&lt;/p&gt;</source>
         <translation>&lt;p&gt;Publicat sota la versió 2.0 de la Llicència Pública General GNU (GPL) o qualsevol altra versió posterior.&lt;/p&gt;</translation>
-    </message>
-</context>
-<context>
-    <name>OCC::LogBrowser</name>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="38"/>
-        <source>Log Output</source>
-        <translation>Sortida del registre</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="44"/>
-        <source>The client can write debug logs to a temporary folder. These logs are very helpful for diagnosing problems.
-Since log files can get large, the client will start a new one for each sync run and compress older ones. It will also delete log files after a couple of hours to avoid consuming too much disk space.
-If enabled, logs will be written to %1</source>
-        <translation>El client pot escriure registres de depuració a una carpeta temporal. Aquests registres són molt útils per a diagnosticar els problemes.
-Com que els fitxers de registre poden créixer, el client en crearà un de nou en cada execució de sincronització i comprimirà els anteriors. També suprimirà els fitxers de registre després d&apos;unes hores per evitar consumir massa espai del disc.
-Si s&apos;habiliten, els registres s&apos;escriuran a %1</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="58"/>
-        <source>Enable logging to temporary folder</source>
-        <translation>Habilita el registre a una carpeta temporal</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="73"/>
-        <source>This setting persists across client restarts.
-A log file or directory specified on the command line overrides this setting.</source>
-        <translation>Aquest paràmetre és persistent entre execucions del client.
-Un fitxer o una carpeta de registre especificats a la línia d&apos;ordres anul·len aquest paràmetre.</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="80"/>
-        <source>Open folder</source>
-        <translation>Obre la carpeta</translation>
     </message>
 </context>
 <context>
@@ -4832,7 +4838,7 @@ Un fitxer o una carpeta de registre especificats a la línia d&apos;ordres anul�
         <translation>El nom del fitxer no es permet al servidor.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2177"/>
+        <location filename="../src/libsync/discovery.cpp" line="2178"/>
         <source>Ignored because it is excluded in &quot;Choose what to sync&quot;</source>
         <translation>S&apos;ha ignorat perquè està exclòs a «Trieu què voleu sincronitzar»</translation>
     </message>
@@ -4874,68 +4880,68 @@ Un fitxer o una carpeta de registre especificats a la línia d&apos;ordres anul�
         <translation>El fitxer no és accessible al servidor.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1337"/>
+        <location filename="../src/libsync/discovery.cpp" line="1338"/>
         <source>Cannot sync due to invalid modification time</source>
         <translation>No es pot sincronitzar perquè l&apos;hora de modificació no és vàlida</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1353"/>
+        <location filename="../src/libsync/discovery.cpp" line="1354"/>
         <source>Upload of %1 exceeds %2 of space left in personal files.</source>
         <translation>La pujada de %1 supera l&apos;espai lliure (%2) dels fitxers personals.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1356"/>
+        <location filename="../src/libsync/discovery.cpp" line="1357"/>
         <source>Upload of %1 exceeds %2 of space left in folder %3.</source>
         <translation>La pujada de %1 supera l&apos;espai lliure (%2) de la carpeta %3.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1372"/>
+        <location filename="../src/libsync/discovery.cpp" line="1373"/>
         <source>Could not upload file, because it is open in &quot;%1&quot;.</source>
         <translation>No s&apos;ha pogut pujar el fitxer perquè està obert a «%1».</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1408"/>
+        <location filename="../src/libsync/discovery.cpp" line="1409"/>
         <source>Could not read local file. It will be checked again on a later sync.</source>
         <translation>No s&apos;ha pogut llegir el fitxer local. Es tornarà a comprovar en una sincronització posterior.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1437"/>
+        <location filename="../src/libsync/discovery.cpp" line="1438"/>
         <source>Error while deleting file record %1 from the database</source>
         <translation>S&apos;ha produït un error en suprimir el registre del fitxer %1 de la base de dades</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1746"/>
-        <location filename="../src/libsync/discovery.cpp" line="2260"/>
+        <location filename="../src/libsync/discovery.cpp" line="1747"/>
+        <location filename="../src/libsync/discovery.cpp" line="2261"/>
         <source>Moved to invalid target, restoring</source>
         <translation>S&apos;ha mogut a una destinació no vàlida; s&apos;està restaurant</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2112"/>
+        <location filename="../src/libsync/discovery.cpp" line="2113"/>
         <source>Cannot modify encrypted item because the selected certificate is not valid.</source>
         <translation>No es pot modificar l&apos;element xifrat perquè el certificat seleccionat no és vàlid.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2211"/>
+        <location filename="../src/libsync/discovery.cpp" line="2212"/>
         <source>Not allowed because you don&apos;t have permission to add subfolders to that folder</source>
         <translation>No es permet perquè no teniu permís per a afegir subcarpetes en aquesta carpeta</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2220"/>
+        <location filename="../src/libsync/discovery.cpp" line="2221"/>
         <source>Not allowed because you don&apos;t have permission to add files in that folder</source>
         <translation>No es permet perquè no teniu permís per a afegir fitxers en aquesta carpeta</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2237"/>
+        <location filename="../src/libsync/discovery.cpp" line="2238"/>
         <source>Not allowed to upload this file because it is read-only on the server, restoring</source>
         <translation>No es permet carregar aquest fitxer perquè és de només lectura en el servidor; s&apos;està restaurant</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2274"/>
+        <location filename="../src/libsync/discovery.cpp" line="2275"/>
         <source>Not allowed to remove, restoring</source>
         <translation>No es permet suprimir; s&apos;està restaurant</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2447"/>
+        <location filename="../src/libsync/discovery.cpp" line="2448"/>
         <source>Error while reading the database</source>
         <translation>Error while reading the database</translation>
     </message>
@@ -5210,17 +5216,17 @@ Un fitxer o una carpeta de registre especificats a la línia d&apos;ordres anul�
         <translation>No s&apos;ha pogut crear la carpeta xifrada.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/propagateremotemkdir.cpp" line="259"/>
+        <location filename="../src/libsync/propagateremotemkdir.cpp" line="260"/>
         <source>Failed to encrypt a folder %1</source>
         <translation>No s&apos;ha pogut xifrar la carpeta %1</translation>
     </message>
     <message>
-        <location filename="../src/libsync/propagateremotemkdir.cpp" line="282"/>
+        <location filename="../src/libsync/propagateremotemkdir.cpp" line="283"/>
         <source>Error writing metadata to the database: %1</source>
         <translation>S&apos;ha produït un error en escriure les metadades a la base de dades: %1</translation>
     </message>
     <message>
-        <location filename="../src/libsync/propagateremotemkdir.cpp" line="285"/>
+        <location filename="../src/libsync/propagateremotemkdir.cpp" line="286"/>
         <source>The file %1 is currently in use</source>
         <translation>El fitxer %1 s&apos;està utilitzant</translation>
     </message>
@@ -5437,7 +5443,7 @@ Un fitxer o una carpeta de registre especificats a la línia d&apos;ordres anul�
 <context>
     <name>OCC::SelectiveSyncDialog</name>
     <message>
-        <location filename="../src/gui/selectivesyncdialog.cpp" line="504"/>
+        <location filename="../src/gui/selectivesyncdialog.cpp" line="506"/>
         <source>Choose What to Sync</source>
         <translation>Trieu què voleu sincronitzar</translation>
     </message>
@@ -5466,12 +5472,12 @@ Un fitxer o una carpeta de registre especificats a la línia d&apos;ordres anul�
     </message>
     <message>
         <location filename="../src/gui/selectivesyncdialog.cpp" line="226"/>
-        <location filename="../src/gui/selectivesyncdialog.cpp" line="305"/>
+        <location filename="../src/gui/selectivesyncdialog.cpp" line="307"/>
         <source>No subfolders currently on the server.</source>
         <translation>Actualment no hi ha subcarpetes en el servidor.</translation>
     </message>
     <message>
-        <location filename="../src/gui/selectivesyncdialog.cpp" line="307"/>
+        <location filename="../src/gui/selectivesyncdialog.cpp" line="309"/>
         <source>An error occurred while loading the list of sub folders.</source>
         <translation>S&apos;ha produït un error en carregar la llista de subcarpetes.</translation>
     </message>
@@ -5611,7 +5617,7 @@ Un fitxer o una carpeta de registre especificats a la línia d&apos;ordres anul�
         <translation>Compartició del menú contextual</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1311"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1313"/>
         <source>I shared something with you</source>
         <translation>He compartit una cosa amb tu</translation>
     </message>
@@ -5745,8 +5751,8 @@ El servidor ha respost amb l&apos;error: %2</translation>
         <translation>Accions de fitxer</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1327"/>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1576"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1329"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1578"/>
         <source>Activity</source>
         <extracomment>Name of the Activity file action.</extracomment>
         <translation>Activitat</translation>
@@ -5757,17 +5763,17 @@ El servidor ha respost amb l&apos;error: %2</translation>
         <translation>Abandona aquest element compartit</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1362"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1364"/>
         <source>Resharing this file is not allowed</source>
         <translation>No es permet tornar a compartir el fitxer</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1362"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1364"/>
         <source>Resharing this folder is not allowed</source>
         <translation>No es permet tornar a compartir la carpeta</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1423"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1425"/>
         <source>Encrypt</source>
         <translation>Xifra</translation>
     </message>
@@ -5782,12 +5788,12 @@ El servidor ha respost amb l&apos;error: %2</translation>
         <translation>Desbloqueja el fitxer</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1453"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1455"/>
         <source>Locked by %1</source>
         <translation>Bloquejat per %1</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1457"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1459"/>
         <source>Expires in %1 minutes</source>
         <comment>remaining time before lock expires</comment>
         <translation><numerusform>Caduca d&apos;aquí a %1 minut</numerusform><numerusform>Caduca d&apos;aquí a %1 minuts</numerusform></translation>
@@ -5823,7 +5829,7 @@ El servidor ha respost amb l&apos;error: %2</translation>
         <translation>Mou i puja…</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1629"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1631"/>
         <source>Delete</source>
         <translation>Suprimeix</translation>
     </message>
@@ -6111,7 +6117,7 @@ El servidor ha respost amb l&apos;error: %2</translation>
     <message>
         <location filename="../src/libsync/syncengine.cpp" line="607"/>
         <source>Using virtual files with suffix, but suffix is not set</source>
-        <translation>S&apos;estan utilitzant fitxers virtuals amb sufix però no s&apos;ha definit el sufix</translation>
+        <translation>S&apos;estan utilitzant fitxers virtuals amb sufix, però no s&apos;ha definit el sufix</translation>
     </message>
     <message>
         <location filename="../src/libsync/syncengine.cpp" line="660"/>
@@ -6138,7 +6144,7 @@ El servidor ha respost amb l&apos;error: %2</translation>
         <location filename="../src/gui/activity/syncstatussummary.cpp" line="146"/>
         <location filename="../src/gui/activity/syncstatussummary.cpp" line="196"/>
         <location filename="../src/gui/activity/syncstatussummary.cpp" line="464"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="223"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="217"/>
         <source>Offline</source>
         <translation>Fora de línia</translation>
     </message>
@@ -6234,61 +6240,57 @@ El servidor ha respost amb l&apos;error: %2</translation>
 <context>
     <name>OCC::Systray</name>
     <message>
-        <location filename="../src/gui/systray.cpp" line="153"/>
+        <location filename="../src/gui/systray.cpp" line="155"/>
         <source>Download</source>
         <extracomment>Name of the macOS notification category for file downloads.</extracomment>
         <translation>Baixades</translation>
     </message>
     <message>
-        <location filename="../src/gui/settingsdialog.cpp" line="165"/>
-        <location filename="../src/gui/systray.cpp" line="586"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="878"/>
-        <source>Add account</source>
-        <translation>Afegeix un compte</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/systray.cpp" line="588"/>
+        <location filename="../src/gui/systray.cpp" line="573"/>
         <source>Open %1 Desktop</source>
         <comment>Open Nextcloud main window. Placeholer will be the application name. Please keep it.</comment>
         <translation>Obre el %1 Desktop</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="591"/>
-        <location filename="../src/gui/systray.cpp" line="601"/>
+        <location filename="../src/gui/systray.cpp" line="576"/>
+        <location filename="../src/gui/systray.cpp" line="586"/>
         <source>Pause sync</source>
         <translation>Atura la sincronització</translation>
     </message>
     <message>
+        <location filename="../src/gui/systray.cpp" line="577"/>
         <location filename="../src/gui/systray.cpp" line="592"/>
-        <location filename="../src/gui/systray.cpp" line="607"/>
         <source>Resume sync</source>
         <translation>Reprèn la sincronització</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="593"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="916"/>
+        <location filename="../src/gui/settingsdialog.cpp" line="165"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="823"/>
+        <source>Add account</source>
+        <translation>Afegeix un compte</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="855"/>
         <source>Settings</source>
         <translation>Paràmetres</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="594"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="860"/>
         <source>Help</source>
         <translation>Ajuda</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="595"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="867"/>
         <source>Exit %1</source>
         <translation>Surt del %1</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="601"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="890"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="834"/>
         <source>Pause sync for all</source>
         <translation>Atura la sincronització de tot</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="607"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="890"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="834"/>
         <source>Resume sync for all</source>
         <translation>Reprèn la sincronització de tot</translation>
     </message>
@@ -7800,47 +7802,47 @@ El servidor ha respost amb l&apos;error: %2</translation>
 <context>
     <name>TrayAccountPopup</name>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="596"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="524"/>
         <source>No apps available</source>
         <translation>No hi ha cap aplicació disponible</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="636"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="578"/>
         <source>Notifications</source>
         <translation>Notificacions</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="660"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="613"/>
         <source>Open</source>
         <translation>Obre</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="673"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="624"/>
         <source>Recent activity</source>
         <translation>Activitat recent</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="680"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="631"/>
         <source>No recent activity</source>
         <translation>No hi ha activitat recent</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="698"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="649"/>
         <source>More activity…</source>
         <translation>Més activitat…</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="767"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="716"/>
         <source>Resolve: %1</source>
         <translation>Resol: %1</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="774"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="723"/>
         <source>User status</source>
         <translation>Estat de l&apos;usuari</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="807"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="755"/>
         <source>Search</source>
         <translation>Cerca</translation>
     </message>
@@ -7848,8 +7850,8 @@ El servidor ha respost amb l&apos;error: %2</translation>
 <context>
     <name>TrayFoldersMenuButton</name>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="737"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="790"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="688"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="738"/>
         <source>Local folder</source>
         <translation>Carpeta local</translation>
     </message>
@@ -7857,7 +7859,7 @@ El servidor ha respost amb l&apos;error: %2</translation>
 <context>
     <name>TrayWindowHeader</name>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="814"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="762"/>
         <source>Apps</source>
         <translation>Aplicacions</translation>
     </message>
@@ -8127,26 +8129,26 @@ El servidor ha respost amb l&apos;error: %2</translation>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="99"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="213"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="225"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="207"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="219"/>
         <source>Online</source>
         <translation>En línia</translation>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="108"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="215"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="209"/>
         <source>Away</source>
         <translation>Absent</translation>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="118"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="217"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="211"/>
         <source>Busy</source>
         <translation>Ocupat</translation>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="127"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="219"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="213"/>
         <source>Do not disturb</source>
         <translation>No molesteu</translation>
     </message>
@@ -8157,7 +8159,7 @@ El servidor ha respost amb l&apos;error: %2</translation>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="139"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="221"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="215"/>
         <source>Invisible</source>
         <translation>Invisible</translation>
     </message>
@@ -8580,6 +8582,40 @@ Aquest és un mode nou i experimental. Si decidiu utilitzar-lo, informeu de qual
         <location filename="../src/gui/guiutility.cpp" line="162"/>
         <source>Stay safe</source>
         <translation>Opta per la seguretat</translation>
+    </message>
+</context>
+<context>
+    <name>OCC::LogBrowser</name>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="38"/>
+        <source>Log Output</source>
+        <translation>Sortida del registre</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="44"/>
+        <source>The client can write debug logs to a temporary folder. These logs are very helpful for diagnosing problems.
+Since log files can get large, the client will start a new one for each sync run and compress older ones. It will also delete log files after a couple of hours to avoid consuming too much disk space.
+If enabled, logs will be written to %1</source>
+        <translation>El client pot escriure registres de depuració a una carpeta temporal. Aquests registres són molt útils per a diagnosticar els problemes.
+Com que els fitxers de registre poden créixer, el client en crearà un de nou en cada execució de sincronització i comprimirà els anteriors. També suprimirà els fitxers de registre després d&apos;unes hores per a evitar consumir massa espai del disc.
+Si s&apos;habiliten, els registres s&apos;escriuran a %1</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="58"/>
+        <source>Enable logging to temporary folder</source>
+        <translation>Habilita el registre a una carpeta temporal</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="73"/>
+        <source>This setting persists across client restarts.
+A log file or directory specified on the command line overrides this setting.</source>
+        <translation>Aquest paràmetre és persistent entre execucions del client.
+Un fitxer o una carpeta de registre especificats a la línia d&apos;ordres anul·len aquest paràmetre.</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="80"/>
+        <source>Open folder</source>
+        <translation>Obre la carpeta</translation>
     </message>
 </context>
 </TS>

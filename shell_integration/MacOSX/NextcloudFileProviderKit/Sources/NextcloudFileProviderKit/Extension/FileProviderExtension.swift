@@ -72,6 +72,7 @@ import OSLog
 
     var syncActions = Set<UUID>()
     var errorActions = Set<UUID>()
+    private var lastBatchFailed = false
     var actionsLock = NSLock()
 
     // Serialization state for `setupDomainAccount(…)`. See the method for details.
@@ -182,6 +183,7 @@ import OSLog
         let oldActions = syncActions
         syncActions.remove(actionId)
         errorActions.insert(actionId)
+        recordBatchOutcomeIfFinished(oldActions: oldActions)
         actionsLock.unlock()
         updatedSyncStateReporting(oldActions: oldActions)
     }
@@ -193,8 +195,16 @@ import OSLog
         let oldActions = syncActions
         syncActions.remove(actionId)
         errorActions.remove(actionId)
+        recordBatchOutcomeIfFinished(oldActions: oldActions)
         actionsLock.unlock()
         updatedSyncStateReporting(oldActions: oldActions)
+    }
+
+    /// Called with actionsLock held so the next batch starts with no pending errors.
+    private func recordBatchOutcomeIfFinished(oldActions: Set<UUID>) {
+        guard !oldActions.isEmpty, syncActions.isEmpty else { return }
+        lastBatchFailed = !errorActions.isEmpty
+        errorActions.removeAll()
     }
 
     func completeSyncAction(_ actionId: UUID, error: Error?) {
@@ -363,7 +373,7 @@ import OSLog
         basedOn itemTemplate: NSFileProviderItem,
         fields: NSFileProviderItemFields,
         contents url: URL?,
-        options _: NSFileProviderCreateItemOptions = [],
+        options: NSFileProviderCreateItemOptions = [],
         request: NSFileProviderRequest,
         completionHandler: @Sendable @escaping (
             NSFileProviderItem?, NSFileProviderItemFields, Bool, Error?
@@ -398,6 +408,13 @@ import OSLog
             logger.debug("Not creating item because database is unavailable.", [.item: itemTemplate.itemIdentifier])
             insertErrorAction(actionId)
             completionHandler(itemTemplate, [], false, NSFileProviderError(.notAuthenticated))
+            return Progress()
+        }
+
+        // Keep new items trashed before upload local. Reimports and deletion conflicts can have a remote identity.
+        if itemTemplate.parentItemIdentifier == .trashContainer, options.isEmpty {
+            removeSyncAction(actionId)
+            completionHandler(itemTemplate, [], false, NSFileProviderError(.excludedFromSync))
             return Progress()
         }
 
@@ -634,7 +651,13 @@ import OSLog
             }
 
             logger.debug("Found item for identifier.", [.item: identifier, .name: item.filename])
-            let error = await item.delete(domain: domain, progress: progress, ignoredFiles: ignoredFiles, dbManager: dbManager)
+            let error = await item.delete(
+                domain: domain,
+                progress: progress,
+                ignoredFiles: ignoredFiles,
+                dbManager: dbManager,
+                changeNotifier: self
+            )
 
             if error != nil {
                 insertErrorAction(actionId)
@@ -886,7 +909,7 @@ import OSLog
 
         setupLock.lock()
 
-        if account == ncAccount || account == pendingAccount {
+        if account.preservingAccountKey(from: config) == ncAccount || account == pendingAccount {
             setupLock.unlock()
             logger.info("Cancelling domain account setup because of receiving the same account information repeatedly.")
             completionHandler?(nil)
@@ -941,13 +964,22 @@ import OSLog
             return .missingAccountInformation
         }
 
-        guard keychain.savePassword(account.password, for: account.username) else {
+        // Two legacy domains can have the same login-derived key in the shared session store.
+        if let session = ncKit.nkCommonInstance.nksessions.session(forAccount: account.ncKitAccount) {
+            guard session.userId.utf8.elementsEqual(account.id.utf8),
+                  session.urlBase.utf8.elementsEqual(account.serverUrl.utf8)
+            else {
+                logger.error("The active session belongs to a different DAV account.")
+                return .invalidCredentials
+            }
+        }
+
+        // A failed write keeps a published account in place, but must not leave the extension without any account.
+        guard keychain.savePassword(account.password, for: account.username) || ncAccount == nil else {
             return .credentialStorageUnavailable
         }
 
-        config.serverUrl = account.serverUrl
-        config.user = account.username
-        config.userId = account.id
+        config.saveAccount(account)
         createUploadJournalCleanup.setDatabase(nil)
         ncKit.appendSession(account: account, userAgent: userAgent)
         ncAccount = account
@@ -1029,6 +1061,7 @@ import OSLog
                 logger.info("Successfully authenticated.")
         }
 
+        let account = account.preservingAccountKey(from: config)
         // Opening the database may import or migrate it, so it happens off the main actor.
         let databaseManager: FilesDatabaseManager
 
@@ -1173,8 +1206,7 @@ import OSLog
         if oldActions.isEmpty, !syncActions.isEmpty {
             argument = "SYNC_STARTED"
         } else if !oldActions.isEmpty, syncActions.isEmpty {
-            argument = errorActions.isEmpty ? "SYNC_FINISHED" : "SYNC_FAILED"
-            errorActions = []
+            argument = lastBatchFailed ? "SYNC_FAILED" : "SYNC_FINISHED"
         }
 
         actionsLock.unlock()
@@ -1191,16 +1223,12 @@ import OSLog
 
     /// Reports the extension's current synchronization state to the app unconditionally.
     ///
-    /// Unlike ``updatedSyncStateReporting(oldActions:)``, which is edge-triggered and deliberately
-    /// bails when sync activity has not changed, this always emits a report. The main app opens an
-    /// XPC connection to the extension on launch; at that point it needs the current resting state
-    /// — typically idle, i.e. "all good" — otherwise it falls back to the misleading
-    /// "Some files could not be synced!" message. See
+    /// On reconnect, report active work or replay the last completed batch's outcome while idle.
     /// https://github.com/nextcloud/desktop/issues/10053.
     func reportCurrentSyncState() {
         actionsLock.lock()
         let syncing = !syncActions.isEmpty
-        let failed = !errorActions.isEmpty
+        let failed = lastBatchFailed || !errorActions.isEmpty
         actionsLock.unlock()
 
         let argument = if syncing {

@@ -808,7 +808,7 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="799"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="747"/>
         <source>Assistant</source>
         <translation>Cúntóir</translation>
     </message>
@@ -1298,7 +1298,7 @@ Cuirfidh an gníomh seo deireadh le haon sioncrónú atá ar siúl faoi láthair
     </message>
     <message>
         <location filename="../src/gui/accountsettings.cpp" line="1529"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="749"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="698"/>
         <source>Log in</source>
         <translation>Logáil isteach</translation>
     </message>
@@ -1640,108 +1640,108 @@ Cuirfidh an gníomh seo deireadh le haon sioncrónú atá ar siúl faoi láthair
         <translation>Cuntas ceangailte.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1347"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1348"/>
         <source>Will require %1 of storage</source>
         <translation>Beidh %1 stórais ag teastáil</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1530"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1531"/>
         <source>%1 free space</source>
         <comment>%1 gets replaced with the size and a matching unit. Example: 3 MB or 5 GB</comment>
         <translation>%1 spás saor</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1540"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1541"/>
         <source>There isn&apos;t enough free space in the local folder!</source>
         <translation>Níl dóthain spáis shaor sa bhfillteán áitiúil!</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1557"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1558"/>
         <source>Please choose a local sync folder.</source>
         <translation>Roghnaigh fillteán sioncrónaithe áitiúil le do thoil.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1562"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1563"/>
         <source>Please choose an empty local sync folder.</source>
         <translation>Roghnaigh fillteán sioncrónaithe áitiúil folamh le do thoil.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1627"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1628"/>
         <source>Could not create local folder %1</source>
         <translation>Níorbh fhéidir fillteán áitiúil %1 a chruthú</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1641"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1642"/>
         <source>Checking remote folder</source>
         <translation>Ag seiceáil fillteán cianda</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1687"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1688"/>
         <source>No remote folder specified!</source>
         <translation>Níor sonraíodh aon fhillteán cianda!</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1697"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1698"/>
         <source>Error: %1</source>
         <translation>Earráid: %1</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1703"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1704"/>
         <source>Creating remote folder</source>
         <translation>Ag cruthú fillteáin iargúlta</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1722"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1723"/>
         <source>The folder creation resulted in HTTP error code %1</source>
         <translation>Mar thoradh ar chruthú fillteáin, tháinig cód earráide HTTP %1</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1724"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1725"/>
         <source>The remote folder creation failed because the provided credentials are wrong. Please go back and check your credentials.</source>
         <translation>Theip ar chruthú fillteáin iargúlta mar gheall ar na dintiúir a cuireadh ar fáil mícheart. Téigh ar ais agus seiceáil do dhintiúir le do thoil.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1726"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1727"/>
         <source>Remote folder %1 creation failed with error &lt;tt&gt;%2&lt;/tt&gt;.</source>
         <translation>Theip ar chruthú fillteáin iargúlta %1 le hearráid &lt;tt&gt;%2&lt;/tt&gt;.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1776"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1777"/>
         <source>Account setup failed while creating the sync folder.</source>
         <translation>Theip ar shocrú cuntais agus an fillteán sioncrónaithe á chruthú.heip ar shocrú cuntais agus an fillteán sioncrónaithe á chruthú.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1788"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1789"/>
         <source>Could not create the sync folder.</source>
         <translation>Níorbh fhéidir an fillteán sioncrónaithe a chruthú.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1894"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1899"/>
         <source>Local Sync Folder</source>
         <translation>Fillteán Sioncrónaithe Áitiúil</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2174"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2184"/>
         <source>Select a certificate</source>
         <translation>Roghnaigh teastas</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2181"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2191"/>
         <source>Certificate files (*.p12 *.pfx)</source>
         <translation>Comhaid teastais (*.p12 *.pfx)</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2194"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2204"/>
         <source>Could not access the selected certificate file.</source>
         <translation>Níorbh fhéidir rochtain a fháil ar an gcomhad teastais roghnaithe.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2199"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2209"/>
         <source>The selected certificate file is empty.</source>
         <translation>Tá an comhad deimhnithe roghnaithe folamh.</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2233"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2243"/>
         <source>Could not load certificate. Maybe wrong password?</source>
         <translation>Níorbh fhéidir an teastas a luchtú. B’fhéidir go bhfuil an focal faire mícheart?</translation>
     </message>
@@ -2154,27 +2154,27 @@ Cuirfidh an gníomh seo deireadh le haon sioncrónú atá ar siúl faoi láthair
         <translation>Níorbh fhéidir an comhad a athainmniú. Cinntigh go bhfuil tú ceangailte leis an bhfreastalaí le do thoil.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="162"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="163"/>
         <source>You don&apos;t have the permission to rename this file. Please ask the author of the file to rename it.</source>
         <translation>Níl cead agat an comhad seo a athainmniú. Iarr ar údar an chomhaid é a athainmniú le do thoil.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="169"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="170"/>
         <source>Failed to fetch permissions with error %1</source>
         <translation>Níorbh fhéidir ceadanna a fháil le hearráid % 1</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="190"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="191"/>
         <source>Filename contains leading and trailing spaces.</source>
         <translation>Tá spásanna tosaigh agus spásanna rianaithe sa chomhadainm.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="193"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="194"/>
         <source>Filename contains leading spaces.</source>
         <translation>Tá spásanna tosaigh san ainm comhaid.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="196"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="197"/>
         <source>Filename contains trailing spaces.</source>
         <translation>Tá spásanna leanúnacha san ainm comhaid.</translation>
     </message>
@@ -2459,23 +2459,23 @@ Cuirfidh an gníomh seo deireadh le haon sioncrónú atá ar siúl faoi láthair
 <context>
     <name>OCC::ConnectionValidator</name>
     <message>
-        <location filename="../src/gui/connectionvalidator.cpp" line="48"/>
+        <location filename="../src/gui/connectionvalidator.cpp" line="50"/>
         <source>No %1 account configured</source>
         <comment>The placeholder will be the application name. Please keep it</comment>
         <translation>Níl cuntas %1 cumraithe</translation>
     </message>
     <message>
-        <location filename="../src/gui/connectionvalidator.cpp" line="191"/>
+        <location filename="../src/gui/connectionvalidator.cpp" line="193"/>
         <source>Timeout</source>
         <translation>Sos</translation>
     </message>
     <message>
-        <location filename="../src/gui/connectionvalidator.cpp" line="175"/>
+        <location filename="../src/gui/connectionvalidator.cpp" line="177"/>
         <source>Authentication error: Either username or password are wrong.</source>
         <translation>Earráid fhíordheimhnithe: Tá ainm úsáideora nó pasfhocal mícheart.</translation>
     </message>
     <message>
-        <location filename="../src/gui/connectionvalidator.cpp" line="263"/>
+        <location filename="../src/gui/connectionvalidator.cpp" line="265"/>
         <source>The provided credentials are not correct</source>
         <translation>Níl na dintiúir a thugtar ceart</translation>
     </message>
@@ -2816,6 +2816,36 @@ Féadfaidh sé seo a bheith ina fhadhb le do leabharlanna OpenSSL.</translation>
         <comment>years elapsed since file last modified</comment>
         <translation><numerusform>%1 bliain ó shin</numerusform><numerusform>%1 bliain ó shin%1 bliain ó shin</numerusform><numerusform>%1 bliain ó shin</numerusform><numerusform>%1 bliain ó shin</numerusform><numerusform>%1 bliain ó shin</numerusform></translation>
     </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="174"/>
+        <source>Syncing</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="176"/>
+        <source>Synced with warnings</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="178"/>
+        <source>Synced</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="180"/>
+        <source>Sync error</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="182"/>
+        <source>Excluded from sync</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
     <message numerus="yes">
         <location filename="../src/gui/filedetails/filedetails.cpp" line="163"/>
         <source>Locked by %1 - Expires in %2 minute(s)</source>
@@ -2826,34 +2856,35 @@ Féadfaidh sé seo a bheith ina fhadhb le do leabharlanna OpenSSL.</translation>
 <context>
     <name>OCC::Flow2Auth</name>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="216"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="279"/>
         <source>Please sign in as %1 to reconnect this account.</source>
         <extracomment>%1 is the login name saved for the existing account.</extracomment>
-        <translation type="unfinished"/>
+        <translation>Sínigh isteach mar %1, le do thoil, chun an cuntas seo a athcheangal.</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="259"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="309"/>
         <source>The returned server URL does not start with HTTPS despite the login URL started with HTTPS. Login will not be possible because this might be a security issue. Please contact your administrator.</source>
         <translation>Ní thosaíonn URL an fhreastalaí ar ais le HTTPS in ainneoin gur thosaigh an URL logáil isteach le HTTPS. Ní bheidh tú in ann logáil isteach toisc go bhféadfadh gur ceist slándála é seo. Déan teagmháil le do riarthóir le do thoil.</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="270"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="320"/>
         <source>The server is temporarily unavailable because it is in maintenance mode. Please try again once maintenance has finished.</source>
         <translation>Níl an freastalaí ar fáil go sealadach mar go bhfuil sé i mód cothabhála. Déan iarracht arís nuair a bheidh an cothabháil críochnaithe.</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="274"/>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="282"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="273"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="324"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="332"/>
         <source>An unexpected error occurred when trying to access the server. Please try to access it again later or contact your server administrator if the issue continues.</source>
         <translation>Tharla earráid gan choinne agus iarracht á déanamh rochtain a fháil ar an bhfreastalaí. Déan iarracht rochtain a fháil air arís ar ball nó déan teagmháil le riarthóir do fhreastalaí má leanann an fhadhb ar aghaidh.</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="287"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="337"/>
         <source>We couldn&apos;t parse the server response. Please try connecting again later or contact your server administrator if the issue continues.</source>
         <translation>Ní raibh muid in ann freagra an fhreastalaí a pharsáil. Déan iarracht ceangal arís ar ball nó déan teagmháil le riarthóir do fhreastalaí má leanann an fhadhb ar aghaidh.</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="291"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="341"/>
         <source>The server did not reply with the expected data. Please try connecting again later or contact your server administrator if the issue continues.</source>
         <translation>Níor fhreagair an freastalaí leis na sonraí a raibh súil leo. Déan iarracht ceangal arís ar ball nó déan teagmháil le riarthóir do fhreastalaí má leanann an fhadhb ar aghaidh.</translation>
     </message>
@@ -3680,12 +3711,12 @@ D&apos;úsáideoirí ardleibhéil: d&apos;fhéadfadh an cheist seo a bheith bain
     <message>
         <location filename="../src/gui/generalsettings.cpp" line="67"/>
         <source>Your system may still start %1 automatically, for example through D-Bus activation or a systemd user service.</source>
-        <translation type="unfinished"/>
+        <translation>D’fhéadfadh do chóras %1 a thosú go huathoibríoch fós, mar shampla trí ghníomhachtú D-Bus nó trí sheirbhís úsáideora systemd.</translation>
     </message>
     <message>
         <location filename="../src/gui/generalsettings.cpp" line="72"/>
         <source>Learn more</source>
-        <translation type="unfinished"/>
+        <translation>Faigh tuilleadh eolais</translation>
     </message>
     <message>
         <location filename="../src/gui/generalsettings.cpp" line="196"/>
@@ -3797,117 +3828,121 @@ D&apos;úsáideoirí ardleibhéil: d&apos;fhéadfadh an cheist seo a bheith bain
 <context>
     <name>OCC::Gui::Sharing::SharingController</name>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="172"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="177"/>
         <source>The server did not generate a valid public-link identifier.</source>
         <translation>Níor ghin an freastalaí aitheantóir bailí do nasc poiblí.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="178"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="181"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="172"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="183"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="186"/>
         <source>Could not create the public link.</source>
         <translation>Níorbh fhéidir an nasc poiblí a chruthú.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="217"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="222"/>
         <source>Could not retrieve the internal link.</source>
         <translation>Níorbh fhéidir an nasc inmheánach a fháil.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="263"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="268"/>
         <source>The server returned an invalid share.</source>
         <translation>Thug an freastalaí comhroinnt neamhbhailí ar ais.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="272"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="275"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="277"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="280"/>
         <source>Could not create the share.</source>
         <translation>Níorbh fhéidir an scair a chruthú.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="320"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="324"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="325"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="329"/>
         <source>Could not delete the share.</source>
         <translation>Níorbh fhéidir an scair a scriosadh.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="353"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="356"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="763"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="766"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="351"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="363"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="366"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="772"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="785"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="788"/>
         <source>Could not add the recipient.</source>
         <translation>Níorbh fhéidir an faighteoir a chur leis.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="384"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="387"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="394"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="397"/>
         <source>Could not remove the recipient.</source>
         <translation>Níorbh fhéidir an faighteoir a bhaint.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="412"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="422"/>
         <source>The server did not generate a valid sharing link.</source>
         <translation>Níor ghin an freastalaí nasc comhroinnte bailí.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="423"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="426"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="433"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="436"/>
         <source>Could not update the sharing link.</source>
         <translation>Níorbh fhéidir an nasc comhroinnte a nuashonrú.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="431"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="434"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="441"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="444"/>
         <source>Could not generate a sharing link.</source>
         <translation>Níorbh fhéidir nasc comhroinnte a ghiniúint.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="464"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="472"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="571"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="579"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="474"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="482"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="581"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="589"/>
         <source>Could not update the permissions.</source>
         <translation>Níorbh fhéidir na ceadanna a nuashonrú.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="528"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="536"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="538"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="546"/>
         <source>Could not update the recipient permissions.</source>
         <translation>Níorbh fhéidir ceadanna an fhaighteora a nuashonrú.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="612"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="616"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="622"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="626"/>
         <source>Could not update the sharing setting.</source>
         <translation>Níorbh fhéidir an socrú comhroinnte a nuashonrú.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="666"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="683"/>
         <source>The server did not activate the share.</source>
         <translation>Níor ghníomhachtaigh an freastalaí an scair.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="669"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="672"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="670"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="686"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="689"/>
         <source>Could not send the share.</source>
         <translation>Níorbh fhéidir an mhír a roinnt.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="713"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="723"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="750"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="757"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="774"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="730"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="740"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="767"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="779"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="796"/>
         <source>The newly created share is no longer available.</source>
         <translation>Níl an scair a cruthaíodh le déanaí ar fáil a thuilleadh.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="735"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="738"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="752"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="755"/>
         <source>Could not attach the item to the share.</source>
         <translation>Níorbh fhéidir an mhír a cheangal leis an scair.</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="834"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="856"/>
         <source>Could not save all changes to the share.</source>
         <translation>Níorbh fhéidir gach athrú ar an scair a shábháil.</translation>
     </message>
@@ -3918,6 +3953,11 @@ D&apos;úsáideoirí ardleibhéil: d&apos;fhéadfadh an cheist seo a bheith bain
         <location filename="../src/gui/creds/httpcredentialsgui.cpp" line="53"/>
         <source>Please enter %1 password:&lt;br&gt;&lt;br&gt;Username: %2&lt;br&gt;Account: %3&lt;br&gt;</source>
         <translation>Iontráil %1 pasfhocal:&lt;br&gt;&lt;br&gt;Ainm úsáideora: %2&lt;br&gt;Cuntas: %3&lt;br&gt;le do thoil</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/creds/httpcredentialsgui.cpp" line="67"/>
+        <source>Could not read the saved password: &quot;%1&quot;</source>
+        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../src/gui/creds/httpcredentialsgui.cpp" line="67"/>
@@ -4345,40 +4385,6 @@ Ní féidir leaganacha a íosghrádú láithreach: ciallaíonn athrú ó leagan 
         <location filename="../src/gui/legalnotice.cpp" line="50"/>
         <source>&lt;p&gt;Licensed under the GNU General Public License (GPL) Version 2.0 or any later version.&lt;/p&gt;</source>
         <translation>&lt;p&gt;Ceadúnaithe faoin GNU Ceadúnas Poiblí Ginearálta (GPL) Leagan 2.0 nó aon leagan níos déanaí.&lt;/p&gt;</translation>
-    </message>
-</context>
-<context>
-    <name>OCC::LogBrowser</name>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="38"/>
-        <source>Log Output</source>
-        <translation>Aschur Logála</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="44"/>
-        <source>The client can write debug logs to a temporary folder. These logs are very helpful for diagnosing problems.
-Since log files can get large, the client will start a new one for each sync run and compress older ones. It will also delete log files after a couple of hours to avoid consuming too much disk space.
-If enabled, logs will be written to %1</source>
-        <translation>Is féidir leis an gcliant logaí dífhabhtaithe a scríobh chuig fillteán sealadach. Tá na logaí seo an-chabhrach chun fadhbanna a dhiagnóisiú.
-Ós rud é gur féidir le comhaid logála a bheith mór, cuirfidh an cliant tús le ceann nua do gach rith sioncronaithe agus comhbhrú na cinn níos sine. Scriosfaidh sé comhaid logála freisin tar éis cúpla uair an chloig chun an iomarca spáis diosca a sheachaint.
-Má tá sé cumasaithe, scríobhfar logaí chuig % 1</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="58"/>
-        <source>Enable logging to temporary folder</source>
-        <translation>Cumasaigh logáil isteach san fhillteán sealadach</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="73"/>
-        <source>This setting persists across client restarts.
-A log file or directory specified on the command line overrides this setting.</source>
-        <translation>Fanann an socrú seo i bhfeidhm fiú tar éis don chliant atosú.
-Má shonraítear comhad logála nó eolaire ar an líne ordaithe, beidh an tsonraíocht sin i réim thar an socrú seo.</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="80"/>
-        <source>Open folder</source>
-        <translation>Oscail fillteán</translation>
     </message>
 </context>
 <context>
@@ -4838,12 +4844,12 @@ Má shonraítear comhad logála nó eolaire ar an líne ordaithe, beidh an tsonr
     <message>
         <location filename="../src/libsync/discovery.cpp" line="500"/>
         <source>The filename is not allowed on the server.</source>
-        <translation type="unfinished"/>
+        <translation>Ní cheadaítear ainm an chomhaid ar an bhfreastalaí.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2177"/>
+        <location filename="../src/libsync/discovery.cpp" line="2178"/>
         <source>Ignored because it is excluded in &quot;Choose what to sync&quot;</source>
-        <translation type="unfinished"/>
+        <translation>Déantar neamhaird de toisc go bhfuil sé eisiata faoi &quot;Roghnaigh cad ba cheart a shioncronú&quot;</translation>
     </message>
     <message>
         <location filename="../src/libsync/discovery.cpp" line="503"/>
@@ -4883,68 +4889,68 @@ Má shonraítear comhad logála nó eolaire ar an líne ordaithe, beidh an tsonr
         <translation>Níl an comhad inrochtana ar an bhfreastalaí.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1337"/>
+        <location filename="../src/libsync/discovery.cpp" line="1338"/>
         <source>Cannot sync due to invalid modification time</source>
         <translation>Ní féidir sioncronú a dhéanamh mar gheall ar am modhnuithe neamhbhailí</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1353"/>
+        <location filename="../src/libsync/discovery.cpp" line="1354"/>
         <source>Upload of %1 exceeds %2 of space left in personal files.</source>
         <translation>Tá uaslódáil %1 níos mó ná %2 den spás atá fágtha i gcomhaid phearsanta.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1356"/>
+        <location filename="../src/libsync/discovery.cpp" line="1357"/>
         <source>Upload of %1 exceeds %2 of space left in folder %3.</source>
         <translation>Tá uaslódáil %1 níos mó ná %2 den spás atá fágtha i bhfillteán %3.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1372"/>
+        <location filename="../src/libsync/discovery.cpp" line="1373"/>
         <source>Could not upload file, because it is open in &quot;%1&quot;.</source>
         <translation>Níorbh fhéidir an comhad a uaslódáil toisc go bhfuil sé oscailte i &quot;% 1&quot;.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1408"/>
+        <location filename="../src/libsync/discovery.cpp" line="1409"/>
         <source>Could not read local file. It will be checked again on a later sync.</source>
         <translation>Níorbh fhéidir comhad áitiúil a léamh. Déanfar seiceáil air arís le linn sioncronaithe níos déanaí.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1437"/>
+        <location filename="../src/libsync/discovery.cpp" line="1438"/>
         <source>Error while deleting file record %1 from the database</source>
         <translation>Earráid agus taifead comhaid % 1 á scriosadh ón mbunachar sonraí</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1746"/>
-        <location filename="../src/libsync/discovery.cpp" line="2260"/>
+        <location filename="../src/libsync/discovery.cpp" line="1747"/>
+        <location filename="../src/libsync/discovery.cpp" line="2261"/>
         <source>Moved to invalid target, restoring</source>
         <translation>Bogtha go dtí an sprioc neamhbhailí, á athchóiriú</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2112"/>
+        <location filename="../src/libsync/discovery.cpp" line="2113"/>
         <source>Cannot modify encrypted item because the selected certificate is not valid.</source>
         <translation>Ní féidir an mhír chriptithe a mhionathrú toisc nach bhfuil an teastas roghnaithe bailí.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2211"/>
+        <location filename="../src/libsync/discovery.cpp" line="2212"/>
         <source>Not allowed because you don&apos;t have permission to add subfolders to that folder</source>
         <translation>Ní cheadaítear toisc nach bhfuil cead agat fofhillteáin a chur leis an bhfillteán sin</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2220"/>
+        <location filename="../src/libsync/discovery.cpp" line="2221"/>
         <source>Not allowed because you don&apos;t have permission to add files in that folder</source>
         <translation>Ní cheadaítear toisc nach bhfuil cead agat comhaid a chur san fhillteán sin</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2237"/>
+        <location filename="../src/libsync/discovery.cpp" line="2238"/>
         <source>Not allowed to upload this file because it is read-only on the server, restoring</source>
         <translation>Ní cheadaítear an comhad seo a uaslódáil toisc go bhfuil sé inléite amháin ar an bhfreastalaí, á athchóiriú</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2274"/>
+        <location filename="../src/libsync/discovery.cpp" line="2275"/>
         <source>Not allowed to remove, restoring</source>
         <translation>Ní cheadaítear a bhaint, a athchóiriú</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2447"/>
+        <location filename="../src/libsync/discovery.cpp" line="2448"/>
         <source>Error while reading the database</source>
         <translation>Earráid agus an bunachar sonraí á léamh</translation>
     </message>
@@ -5219,17 +5225,17 @@ Má shonraítear comhad logála nó eolaire ar an líne ordaithe, beidh an tsonr
         <translation>Theip ar fhillteán criptithe a chruthú.</translation>
     </message>
     <message>
-        <location filename="../src/libsync/propagateremotemkdir.cpp" line="259"/>
+        <location filename="../src/libsync/propagateremotemkdir.cpp" line="260"/>
         <source>Failed to encrypt a folder %1</source>
         <translation>Níorbh fhéidir fillteán % 1 a chriptiú</translation>
     </message>
     <message>
-        <location filename="../src/libsync/propagateremotemkdir.cpp" line="282"/>
+        <location filename="../src/libsync/propagateremotemkdir.cpp" line="283"/>
         <source>Error writing metadata to the database: %1</source>
         <translation>Earráid agus meiteashonraí á scríobh chuig an mbunachar sonraí: % 1</translation>
     </message>
     <message>
-        <location filename="../src/libsync/propagateremotemkdir.cpp" line="285"/>
+        <location filename="../src/libsync/propagateremotemkdir.cpp" line="286"/>
         <source>The file %1 is currently in use</source>
         <translation>Tá comhad % 1 in úsáid faoi láthair</translation>
     </message>
@@ -5446,7 +5452,7 @@ Má shonraítear comhad logála nó eolaire ar an líne ordaithe, beidh an tsonr
 <context>
     <name>OCC::SelectiveSyncDialog</name>
     <message>
-        <location filename="../src/gui/selectivesyncdialog.cpp" line="504"/>
+        <location filename="../src/gui/selectivesyncdialog.cpp" line="506"/>
         <source>Choose What to Sync</source>
         <translation>Roghnaigh Cad atá le Sioncronú</translation>
     </message>
@@ -5475,12 +5481,12 @@ Má shonraítear comhad logála nó eolaire ar an líne ordaithe, beidh an tsonr
     </message>
     <message>
         <location filename="../src/gui/selectivesyncdialog.cpp" line="226"/>
-        <location filename="../src/gui/selectivesyncdialog.cpp" line="305"/>
+        <location filename="../src/gui/selectivesyncdialog.cpp" line="307"/>
         <source>No subfolders currently on the server.</source>
         <translation>Níl fofhillteáin ar bith ar an bhfreastalaí faoi láthair.</translation>
     </message>
     <message>
-        <location filename="../src/gui/selectivesyncdialog.cpp" line="307"/>
+        <location filename="../src/gui/selectivesyncdialog.cpp" line="309"/>
         <source>An error occurred while loading the list of sub folders.</source>
         <translation>Tharla earráid agus liosta na bhfo-fhillteán á lódáil.</translation>
     </message>
@@ -5620,7 +5626,7 @@ Má shonraítear comhad logála nó eolaire ar an líne ordaithe, beidh an tsonr
         <translation>Comhthéacs roghchláir a roinnt</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1311"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1313"/>
         <source>I shared something with you</source>
         <translation>Roinn mé rud éigin leat</translation>
     </message>
@@ -5754,8 +5760,8 @@ D&apos;fhreagair an freastalaí le hearráid: % 2</translation>
         <translation>Gníomhartha comhaid</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1327"/>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1576"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1329"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1578"/>
         <source>Activity</source>
         <extracomment>Name of the Activity file action.</extracomment>
         <translation>Gníomhaíocht</translation>
@@ -5766,17 +5772,17 @@ D&apos;fhreagair an freastalaí le hearráid: % 2</translation>
         <translation>Fág an sciar seo</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1362"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1364"/>
         <source>Resharing this file is not allowed</source>
         <translation>Ní cheadaítear an comhad seo a chomhroinnt</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1362"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1364"/>
         <source>Resharing this folder is not allowed</source>
         <translation>Ní cheadaítear an fillteán seo a athroinnt</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1423"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1425"/>
         <source>Encrypt</source>
         <translation>Criptigh</translation>
     </message>
@@ -5791,12 +5797,12 @@ D&apos;fhreagair an freastalaí le hearráid: % 2</translation>
         <translation>Díghlasáil an comhad</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1453"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1455"/>
         <source>Locked by %1</source>
         <translation>Faoi ghlas le % 1</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1457"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1459"/>
         <source>Expires in %1 minutes</source>
         <comment>remaining time before lock expires</comment>
         <translation><numerusform>Éagaíonn i %1 nóiméad</numerusform><numerusform>Éagaíonn i %1 nóiméad</numerusform><numerusform>Éagaíonn i %1 nóiméad</numerusform><numerusform>Éagaíonn i %1 nóiméad</numerusform><numerusform>Éagaíonn i %1 nóiméad</numerusform></translation>
@@ -5832,7 +5838,7 @@ D&apos;fhreagair an freastalaí le hearráid: % 2</translation>
         <translation>Bog agus uaslódáil…</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1629"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1631"/>
         <source>Delete</source>
         <translation>Scrios</translation>
     </message>
@@ -6080,7 +6086,7 @@ D&apos;fhreagair an freastalaí le hearráid: % 2</translation>
     <message>
         <location filename="../src/libsync/syncengine.cpp" line="619"/>
         <source>Unable to read the &quot;Choose what to sync&quot; settings from the local database</source>
-        <translation type="unfinished"/>
+        <translation>Níorbh fhéidir na socruithe &quot;Roghnaigh cad ba cheart a shioncronú&quot; a léamh ón mbunachar sonraí áitiúil</translation>
     </message>
     <message>
         <location filename="../src/libsync/syncengine.cpp" line="1488"/>
@@ -6147,7 +6153,7 @@ D&apos;fhreagair an freastalaí le hearráid: % 2</translation>
         <location filename="../src/gui/activity/syncstatussummary.cpp" line="146"/>
         <location filename="../src/gui/activity/syncstatussummary.cpp" line="196"/>
         <location filename="../src/gui/activity/syncstatussummary.cpp" line="464"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="223"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="217"/>
         <source>Offline</source>
         <translation>As líne</translation>
     </message>
@@ -6243,61 +6249,57 @@ D&apos;fhreagair an freastalaí le hearráid: % 2</translation>
 <context>
     <name>OCC::Systray</name>
     <message>
-        <location filename="../src/gui/systray.cpp" line="153"/>
+        <location filename="../src/gui/systray.cpp" line="155"/>
         <source>Download</source>
         <extracomment>Name of the macOS notification category for file downloads.</extracomment>
         <translation>Íosluchtaigh</translation>
     </message>
     <message>
-        <location filename="../src/gui/settingsdialog.cpp" line="165"/>
-        <location filename="../src/gui/systray.cpp" line="586"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="878"/>
-        <source>Add account</source>
-        <translation>Cuir cuntas leis</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/systray.cpp" line="588"/>
+        <location filename="../src/gui/systray.cpp" line="573"/>
         <source>Open %1 Desktop</source>
         <comment>Open Nextcloud main window. Placeholer will be the application name. Please keep it.</comment>
         <translation>Oscail Deasc %1</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="591"/>
-        <location filename="../src/gui/systray.cpp" line="601"/>
+        <location filename="../src/gui/systray.cpp" line="576"/>
+        <location filename="../src/gui/systray.cpp" line="586"/>
         <source>Pause sync</source>
         <translation>Cuir an sioncronú ar sos</translation>
     </message>
     <message>
+        <location filename="../src/gui/systray.cpp" line="577"/>
         <location filename="../src/gui/systray.cpp" line="592"/>
-        <location filename="../src/gui/systray.cpp" line="607"/>
         <source>Resume sync</source>
         <translation>Lean an sioncronú</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="593"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="916"/>
+        <location filename="../src/gui/settingsdialog.cpp" line="165"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="823"/>
+        <source>Add account</source>
+        <translation>Cuir cuntas leis</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="855"/>
         <source>Settings</source>
         <translation>Socruithe</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="594"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="860"/>
         <source>Help</source>
         <translation>Cabhrú</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="595"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="867"/>
         <source>Exit %1</source>
         <translation>Scoir % 1</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="601"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="890"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="834"/>
         <source>Pause sync for all</source>
         <translation>Cuir an sioncronú ar sos do chách</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="607"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="890"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="834"/>
         <source>Resume sync for all</source>
         <translation>Lean an sioncronú do chách</translation>
     </message>
@@ -7809,47 +7811,47 @@ D&apos;fhreagair an freastalaí le hearráid: % 2</translation>
 <context>
     <name>TrayAccountPopup</name>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="596"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="524"/>
         <source>No apps available</source>
         <translation>Níl aon aipeanna ar fáil</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="636"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="578"/>
         <source>Notifications</source>
         <translation>Fógraí</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="660"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="613"/>
         <source>Open</source>
         <translation>Oscail</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="673"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="624"/>
         <source>Recent activity</source>
         <translation>Gníomhaíocht le déanaí</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="680"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="631"/>
         <source>No recent activity</source>
         <translation>Gan aon ghníomhaíocht le déanaí</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="698"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="649"/>
         <source>More activity…</source>
         <translation>Tuilleadh gníomhaíochta…</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="767"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="716"/>
         <source>Resolve: %1</source>
         <translation>Réitigh: %1</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="774"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="723"/>
         <source>User status</source>
         <translation>Stádas úsáideora</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="807"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="755"/>
         <source>Search</source>
         <translation>Cuardaigh</translation>
     </message>
@@ -7857,8 +7859,8 @@ D&apos;fhreagair an freastalaí le hearráid: % 2</translation>
 <context>
     <name>TrayFoldersMenuButton</name>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="737"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="790"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="688"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="738"/>
         <source>Local folder</source>
         <translation>Fillteán áitiúil</translation>
     </message>
@@ -7866,7 +7868,7 @@ D&apos;fhreagair an freastalaí le hearráid: % 2</translation>
 <context>
     <name>TrayWindowHeader</name>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="814"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="762"/>
         <source>Apps</source>
         <translation>Aipeanna</translation>
     </message>
@@ -8136,26 +8138,26 @@ D&apos;fhreagair an freastalaí le hearráid: % 2</translation>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="99"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="213"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="225"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="207"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="219"/>
         <source>Online</source>
         <translation>Ar líne</translation>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="108"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="215"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="209"/>
         <source>Away</source>
         <translation>Ar shiúl</translation>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="118"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="217"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="211"/>
         <source>Busy</source>
         <translation>Gnóthach</translation>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="127"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="219"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="213"/>
         <source>Do not disturb</source>
         <translation>Ná cuir isteach</translation>
     </message>
@@ -8166,7 +8168,7 @@ D&apos;fhreagair an freastalaí le hearráid: % 2</translation>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="139"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="221"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="215"/>
         <source>Invisible</source>
         <translation>Dofheicthe</translation>
     </message>
@@ -8589,6 +8591,40 @@ Is mód nua, turgnamhach é seo. Má shocraíonn tú é a úsáid, cuir aon fhad
         <location filename="../src/gui/guiutility.cpp" line="162"/>
         <source>Stay safe</source>
         <translation>Fan sábháilte</translation>
+    </message>
+</context>
+<context>
+    <name>OCC::LogBrowser</name>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="38"/>
+        <source>Log Output</source>
+        <translation>Aschur Logála</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="44"/>
+        <source>The client can write debug logs to a temporary folder. These logs are very helpful for diagnosing problems.
+Since log files can get large, the client will start a new one for each sync run and compress older ones. It will also delete log files after a couple of hours to avoid consuming too much disk space.
+If enabled, logs will be written to %1</source>
+        <translation>Is féidir leis an gcliant logaí dífhabhtaithe a scríobh chuig fillteán sealadach. Tá na logaí seo an-chabhrach chun fadhbanna a dhiagnóisiú.
+Ós rud é gur féidir le comhaid logála a bheith mór, cuirfidh an cliant tús le ceann nua do gach rith sioncronaithe agus comhbhrú na cinn níos sine. Scriosfaidh sé comhaid logála freisin tar éis cúpla uair an chloig chun an iomarca spáis diosca a sheachaint.
+Má tá sé cumasaithe, scríobhfar logaí chuig % 1</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="58"/>
+        <source>Enable logging to temporary folder</source>
+        <translation>Cumasaigh logáil isteach san fhillteán sealadach</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="73"/>
+        <source>This setting persists across client restarts.
+A log file or directory specified on the command line overrides this setting.</source>
+        <translation>Fanann an socrú seo i bhfeidhm fiú tar éis don chliant atosú.
+Má shonraítear comhad logála nó eolaire ar an líne ordaithe, beidh an tsonraíocht sin i réim thar an socrú seo.</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="80"/>
+        <source>Open folder</source>
+        <translation>Oscail fillteán</translation>
     </message>
 </context>
 </TS>

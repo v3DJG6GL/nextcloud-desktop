@@ -808,7 +808,7 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="799"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="747"/>
         <source>Assistant</source>
         <translation>助理</translation>
     </message>
@@ -1300,7 +1300,7 @@ This action will abort any currently running synchronization.</source>
     </message>
     <message>
         <location filename="../src/gui/accountsettings.cpp" line="1529"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="749"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="698"/>
         <source>Log in</source>
         <translation>登入</translation>
     </message>
@@ -1642,108 +1642,108 @@ This action will abort any currently running synchronization.</source>
         <translation>帳戶已連線。</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1347"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1348"/>
         <source>Will require %1 of storage</source>
         <translation>需要 %1 儲存空間</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1530"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1531"/>
         <source>%1 free space</source>
         <comment>%1 gets replaced with the size and a matching unit. Example: 3 MB or 5 GB</comment>
         <translation>可用空間：%1</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1540"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1541"/>
         <source>There isn&apos;t enough free space in the local folder!</source>
         <translation>本機資料夾沒有足夠可用空間！</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1557"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1558"/>
         <source>Please choose a local sync folder.</source>
         <translation>請選擇本機同步資料夾。</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1562"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1563"/>
         <source>Please choose an empty local sync folder.</source>
         <translation>請選擇空白的本機同步資料夾。</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1627"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1628"/>
         <source>Could not create local folder %1</source>
         <translation>無法建立本機資料夾 %1</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1641"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1642"/>
         <source>Checking remote folder</source>
         <translation>正在檢查遠端資料夾</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1687"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1688"/>
         <source>No remote folder specified!</source>
         <translation>未指定遠端資料夾！</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1697"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1698"/>
         <source>Error: %1</source>
         <translation>錯誤：%1</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1703"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1704"/>
         <source>Creating remote folder</source>
         <translation>正在建立遠端資料夾</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1722"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1723"/>
         <source>The folder creation resulted in HTTP error code %1</source>
         <translation>建立資料夾時傳回 HTTP 錯誤代碼 %1</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1724"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1725"/>
         <source>The remote folder creation failed because the provided credentials are wrong. Please go back and check your credentials.</source>
         <translation>由於提供的憑證不正確，無法建立遠端資料夾。請返回並檢查你的憑證。</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1726"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1727"/>
         <source>Remote folder %1 creation failed with error &lt;tt&gt;%2&lt;/tt&gt;.</source>
         <translation>建立遠端資料夾 %1 失敗，錯誤：&lt;tt&gt;%2&lt;/tt&gt;。</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1776"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1777"/>
         <source>Account setup failed while creating the sync folder.</source>
         <translation>建立同步資料夾時帳戶設定失敗。</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1788"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1789"/>
         <source>Could not create the sync folder.</source>
         <translation>無法建立同步資料夾。</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1894"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="1899"/>
         <source>Local Sync Folder</source>
         <translation>本機同步資料夾</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2174"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2184"/>
         <source>Select a certificate</source>
         <translation>選擇憑證</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2181"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2191"/>
         <source>Certificate files (*.p12 *.pfx)</source>
         <translation>憑證檔案 (*.p12 *.pfx)</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2194"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2204"/>
         <source>Could not access the selected certificate file.</source>
         <translation>無法存取所選的憑證檔案。</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2199"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2209"/>
         <source>The selected certificate file is empty.</source>
         <translation>所選的憑證檔案是空的。</translation>
     </message>
     <message>
-        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2233"/>
+        <location filename="../src/gui/wizard/accountwizardcontroller.cpp" line="2243"/>
         <source>Could not load certificate. Maybe wrong password?</source>
         <translation>無法載入憑證。密碼可能不正確？</translation>
     </message>
@@ -2158,27 +2158,27 @@ This action will abort any currently running synchronization.</source>
         <translation>無法重命名檔案。請確保您已連接到伺服器。</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="162"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="163"/>
         <source>You don&apos;t have the permission to rename this file. Please ask the author of the file to rename it.</source>
         <translation>您無權重命名此檔案。請要求檔案的擁有者重命名它。</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="169"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="170"/>
         <source>Failed to fetch permissions with error %1</source>
         <translation>擷取權限失敗，錯誤為 %1</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="190"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="191"/>
         <source>Filename contains leading and trailing spaces.</source>
         <translation>檔案名包含前導和尾隨空格。</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="193"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="194"/>
         <source>Filename contains leading spaces.</source>
         <translation>檔案名包含前導空格。</translation>
     </message>
     <message>
-        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="196"/>
+        <location filename="../src/libsync/caseclashconflictsolver.cpp" line="197"/>
         <source>Filename contains trailing spaces.</source>
         <translation>檔案名包含尾隨空格。</translation>
     </message>
@@ -2463,23 +2463,23 @@ This action will abort any currently running synchronization.</source>
 <context>
     <name>OCC::ConnectionValidator</name>
     <message>
-        <location filename="../src/gui/connectionvalidator.cpp" line="48"/>
+        <location filename="../src/gui/connectionvalidator.cpp" line="50"/>
         <source>No %1 account configured</source>
         <comment>The placeholder will be the application name. Please keep it</comment>
         <translation>未配置 %1 帳號</translation>
     </message>
     <message>
-        <location filename="../src/gui/connectionvalidator.cpp" line="191"/>
+        <location filename="../src/gui/connectionvalidator.cpp" line="193"/>
         <source>Timeout</source>
         <translation>逾時</translation>
     </message>
     <message>
-        <location filename="../src/gui/connectionvalidator.cpp" line="175"/>
+        <location filename="../src/gui/connectionvalidator.cpp" line="177"/>
         <source>Authentication error: Either username or password are wrong.</source>
         <translation>驗證錯誤︰用戶名稱或是密碼錯誤</translation>
     </message>
     <message>
-        <location filename="../src/gui/connectionvalidator.cpp" line="263"/>
+        <location filename="../src/gui/connectionvalidator.cpp" line="265"/>
         <source>The provided credentials are not correct</source>
         <translation>提供的憑證不正確</translation>
     </message>
@@ -2819,6 +2819,36 @@ This can be an issue with your OpenSSL libraries.</source>
         <comment>years elapsed since file last modified</comment>
         <translation><numerusform>%1 年前</numerusform></translation>
     </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="174"/>
+        <source>Syncing</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="176"/>
+        <source>Synced with warnings</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="178"/>
+        <source>Synced</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="180"/>
+        <source>Sync error</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../src/gui/filedetails/filedetails.cpp" line="182"/>
+        <source>Excluded from sync</source>
+        <comment>sync status of the file shown in the file details</comment>
+        <translation type="unfinished"/>
+    </message>
     <message numerus="yes">
         <location filename="../src/gui/filedetails/filedetails.cpp" line="163"/>
         <source>Locked by %1 - Expires in %2 minute(s)</source>
@@ -2829,34 +2859,35 @@ This can be an issue with your OpenSSL libraries.</source>
 <context>
     <name>OCC::Flow2Auth</name>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="216"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="279"/>
         <source>Please sign in as %1 to reconnect this account.</source>
         <extracomment>%1 is the login name saved for the existing account.</extracomment>
         <translation>請以 %1 的身份登入，以重新連接此帳戶。</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="259"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="309"/>
         <source>The returned server URL does not start with HTTPS despite the login URL started with HTTPS. Login will not be possible because this might be a security issue. Please contact your administrator.</source>
         <translation>儘管登錄 URL 以 HTTPS 開頭，但返回的伺服器 URL 不以 HTTPS 開頭。 出於安全考慮，您將無法登錄。 請聯繫您的管理員。</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="270"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="320"/>
         <source>The server is temporarily unavailable because it is in maintenance mode. Please try again once maintenance has finished.</source>
         <translation>伺服器因進入維護模式而暫時無法使用。請在維護完成後再試。</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="274"/>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="282"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="273"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="324"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="332"/>
         <source>An unexpected error occurred when trying to access the server. Please try to access it again later or contact your server administrator if the issue continues.</source>
         <translation>嘗試存取伺服器時發生未預期的錯誤。請稍後再試；若問題持續，請聯絡你的伺服器管理員。</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="287"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="337"/>
         <source>We couldn&apos;t parse the server response. Please try connecting again later or contact your server administrator if the issue continues.</source>
         <translation>無法分析伺服器回應。請稍後再試連線，如問題持續，請聯絡伺服器管理員。</translation>
     </message>
     <message>
-        <location filename="../src/gui/creds/flow2auth.cpp" line="291"/>
+        <location filename="../src/gui/creds/flow2auth.cpp" line="341"/>
         <source>The server did not reply with the expected data. Please try connecting again later or contact your server administrator if the issue continues.</source>
         <translation>伺服器未傳回預期的資料。請稍後再嘗試連線；若問題持續，請聯絡你的伺服器管理員。</translation>
     </message>
@@ -3799,117 +3830,121 @@ For advanced users: this issue might be related to multiple sync database files 
 <context>
     <name>OCC::Gui::Sharing::SharingController</name>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="172"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="177"/>
         <source>The server did not generate a valid public-link identifier.</source>
         <translation>伺服器未產生有效的公開連結識別碼。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="178"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="181"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="172"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="183"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="186"/>
         <source>Could not create the public link.</source>
         <translation>無法建立公開連結。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="217"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="222"/>
         <source>Could not retrieve the internal link.</source>
         <translation>無法取得內部連結。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="263"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="268"/>
         <source>The server returned an invalid share.</source>
         <translation>伺服器傳回無效的共享。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="272"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="275"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="277"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="280"/>
         <source>Could not create the share.</source>
         <translation>無法建立共享。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="320"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="324"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="325"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="329"/>
         <source>Could not delete the share.</source>
         <translation>無法刪除共享。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="353"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="356"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="763"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="766"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="351"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="363"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="366"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="772"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="785"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="788"/>
         <source>Could not add the recipient.</source>
         <translation>無法新增收件者。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="384"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="387"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="394"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="397"/>
         <source>Could not remove the recipient.</source>
         <translation>無法移除收件者。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="412"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="422"/>
         <source>The server did not generate a valid sharing link.</source>
         <translation>伺服器未產生有效的共享連結。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="423"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="426"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="433"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="436"/>
         <source>Could not update the sharing link.</source>
         <translation>無法更新共享連結。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="431"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="434"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="441"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="444"/>
         <source>Could not generate a sharing link.</source>
         <translation>無法產生共享連結。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="464"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="472"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="571"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="579"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="474"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="482"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="581"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="589"/>
         <source>Could not update the permissions.</source>
         <translation>無法更新權限。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="528"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="536"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="538"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="546"/>
         <source>Could not update the recipient permissions.</source>
         <translation>無法更新收件者權限。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="612"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="616"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="622"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="626"/>
         <source>Could not update the sharing setting.</source>
         <translation>無法更新共享設定。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="666"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="683"/>
         <source>The server did not activate the share.</source>
         <translation>伺服器未啟用共享。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="669"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="672"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="670"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="686"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="689"/>
         <source>Could not send the share.</source>
         <translation>無法傳送共享。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="713"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="723"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="750"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="757"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="774"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="730"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="740"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="767"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="779"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="796"/>
         <source>The newly created share is no longer available.</source>
         <translation>新建立的共享已無法使用。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="735"/>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="738"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="752"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="755"/>
         <source>Could not attach the item to the share.</source>
         <translation>無法將項目附加至共享。</translation>
     </message>
     <message>
-        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="834"/>
+        <location filename="../src/gui/sharing/sharingcontroller.cpp" line="856"/>
         <source>Could not save all changes to the share.</source>
         <translation>無法儲存共享的所有變更。</translation>
     </message>
@@ -3920,6 +3955,11 @@ For advanced users: this issue might be related to multiple sync database files 
         <location filename="../src/gui/creds/httpcredentialsgui.cpp" line="53"/>
         <source>Please enter %1 password:&lt;br&gt;&lt;br&gt;Username: %2&lt;br&gt;Account: %3&lt;br&gt;</source>
         <translation>請輸入 %1 密碼：&lt;br&gt;&lt;br&gt;用戶名：%2&lt;br&gt;帳戶：%3&lt;br&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/creds/httpcredentialsgui.cpp" line="67"/>
+        <source>Could not read the saved password: &quot;%1&quot;</source>
+        <translation>無法讀取已儲存的密碼：「%1」</translation>
     </message>
     <message>
         <location filename="../src/gui/creds/httpcredentialsgui.cpp" line="67"/>
@@ -4348,40 +4388,6 @@ Downgrading versions is not possible immediately: changing from stable to enterp
         <location filename="../src/gui/legalnotice.cpp" line="50"/>
         <source>&lt;p&gt;Licensed under the GNU General Public License (GPL) Version 2.0 or any later version.&lt;/p&gt;</source>
         <translation>&lt;p&gt;使用GNU General Public License（GPL）Version 2.0 或是更新的版本授權使用&lt;/p&gt;</translation>
-    </message>
-</context>
-<context>
-    <name>OCC::LogBrowser</name>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="38"/>
-        <source>Log Output</source>
-        <translation>記錄輸出</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="44"/>
-        <source>The client can write debug logs to a temporary folder. These logs are very helpful for diagnosing problems.
-Since log files can get large, the client will start a new one for each sync run and compress older ones. It will also delete log files after a couple of hours to avoid consuming too much disk space.
-If enabled, logs will be written to %1</source>
-        <translation>客戶端可以將 debug 日誌寫入臨時資料夾。這些日誌對於診斷問題非常有用。
-由於日誌文件會變大，客戶端將為每次同步運行啟動一個新檔案，並壓縮較舊的文件。幾個小時後，它還將刪除日誌文件，以避免佔用過多的磁盤空間 。
-如果啟用，日誌將被寫入 %1</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="58"/>
-        <source>Enable logging to temporary folder</source>
-        <translation>啟用記錄到暫存資料夾</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="73"/>
-        <source>This setting persists across client restarts.
-A log file or directory specified on the command line overrides this setting.</source>
-        <translation>此設定在用戶端重新啟動後仍然有效。
-在命令列中指定的記錄檔或目錄將覆蓋此設定。</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/logbrowser.cpp" line="80"/>
-        <source>Open folder</source>
-        <translation>開啟資料夾</translation>
     </message>
 </context>
 <context>
@@ -4844,7 +4850,7 @@ A log file or directory specified on the command line overrides this setting.</s
         <translation>伺服器不允許使用此檔案名稱。</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2177"/>
+        <location filename="../src/libsync/discovery.cpp" line="2178"/>
         <source>Ignored because it is excluded in &quot;Choose what to sync&quot;</source>
         <translation>因已在「選擇要同步的內容」中排除而被忽略</translation>
     </message>
@@ -4886,68 +4892,68 @@ A log file or directory specified on the command line overrides this setting.</s
         <translation>無法存取伺服器上的檔案。</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1337"/>
+        <location filename="../src/libsync/discovery.cpp" line="1338"/>
         <source>Cannot sync due to invalid modification time</source>
         <translation>由於修改時間無效，無法同步</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1353"/>
+        <location filename="../src/libsync/discovery.cpp" line="1354"/>
         <source>Upload of %1 exceeds %2 of space left in personal files.</source>
         <translation>%1 的上傳超過了個人檔案中剩餘空間的 %2。</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1356"/>
+        <location filename="../src/libsync/discovery.cpp" line="1357"/>
         <source>Upload of %1 exceeds %2 of space left in folder %3.</source>
         <translation>%1 的上傳超過了資料夾 %3 中的剩餘空間的 %2。</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1372"/>
+        <location filename="../src/libsync/discovery.cpp" line="1373"/>
         <source>Could not upload file, because it is open in &quot;%1&quot;.</source>
         <translation>無法上傳檔案，因為其於「%1」開啟。</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1408"/>
+        <location filename="../src/libsync/discovery.cpp" line="1409"/>
         <source>Could not read local file. It will be checked again on a later sync.</source>
         <translation>無法讀取本機檔案。系統將在稍後同步時再次檢查此檔案。</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1437"/>
+        <location filename="../src/libsync/discovery.cpp" line="1438"/>
         <source>Error while deleting file record %1 from the database</source>
         <translation>從數據庫中刪除檔案記錄 %1 時出錯</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="1746"/>
-        <location filename="../src/libsync/discovery.cpp" line="2260"/>
+        <location filename="../src/libsync/discovery.cpp" line="1747"/>
+        <location filename="../src/libsync/discovery.cpp" line="2261"/>
         <source>Moved to invalid target, restoring</source>
         <translation>已移至無效目標，正在還原</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2112"/>
+        <location filename="../src/libsync/discovery.cpp" line="2113"/>
         <source>Cannot modify encrypted item because the selected certificate is not valid.</source>
         <translation>無法修改已加密項目，因為選擇的證書無效。</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2211"/>
+        <location filename="../src/libsync/discovery.cpp" line="2212"/>
         <source>Not allowed because you don&apos;t have permission to add subfolders to that folder</source>
         <translation>拒絕此操作，您沒有在此新增子資料夾的權限。</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2220"/>
+        <location filename="../src/libsync/discovery.cpp" line="2221"/>
         <source>Not allowed because you don&apos;t have permission to add files in that folder</source>
         <translation>拒絕此操作，您沒有新增檔案在此資料夾的權限。</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2237"/>
+        <location filename="../src/libsync/discovery.cpp" line="2238"/>
         <source>Not allowed to upload this file because it is read-only on the server, restoring</source>
         <translation>不允許上傳此檔案，因為它在伺服器上是唯讀的，正在還原</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2274"/>
+        <location filename="../src/libsync/discovery.cpp" line="2275"/>
         <source>Not allowed to remove, restoring</source>
         <translation>不允許刪除，還原</translation>
     </message>
     <message>
-        <location filename="../src/libsync/discovery.cpp" line="2447"/>
+        <location filename="../src/libsync/discovery.cpp" line="2448"/>
         <source>Error while reading the database</source>
         <translation>讀取數據庫時發生錯誤。</translation>
     </message>
@@ -5222,17 +5228,17 @@ A log file or directory specified on the command line overrides this setting.</s
         <translation>無法建立加密資料夾。</translation>
     </message>
     <message>
-        <location filename="../src/libsync/propagateremotemkdir.cpp" line="259"/>
+        <location filename="../src/libsync/propagateremotemkdir.cpp" line="260"/>
         <source>Failed to encrypt a folder %1</source>
         <translation>加密資料夾失敗 %1</translation>
     </message>
     <message>
-        <location filename="../src/libsync/propagateremotemkdir.cpp" line="282"/>
+        <location filename="../src/libsync/propagateremotemkdir.cpp" line="283"/>
         <source>Error writing metadata to the database: %1</source>
         <translation>將詮釋資料寫入到資料庫時發生錯誤：%1</translation>
     </message>
     <message>
-        <location filename="../src/libsync/propagateremotemkdir.cpp" line="285"/>
+        <location filename="../src/libsync/propagateremotemkdir.cpp" line="286"/>
         <source>The file %1 is currently in use</source>
         <translation>檔案 %1 正在使用中</translation>
     </message>
@@ -5449,7 +5455,7 @@ A log file or directory specified on the command line overrides this setting.</s
 <context>
     <name>OCC::SelectiveSyncDialog</name>
     <message>
-        <location filename="../src/gui/selectivesyncdialog.cpp" line="504"/>
+        <location filename="../src/gui/selectivesyncdialog.cpp" line="506"/>
         <source>Choose What to Sync</source>
         <translation>選擇要同步的項目</translation>
     </message>
@@ -5478,12 +5484,12 @@ A log file or directory specified on the command line overrides this setting.</s
     </message>
     <message>
         <location filename="../src/gui/selectivesyncdialog.cpp" line="226"/>
-        <location filename="../src/gui/selectivesyncdialog.cpp" line="305"/>
+        <location filename="../src/gui/selectivesyncdialog.cpp" line="307"/>
         <source>No subfolders currently on the server.</source>
         <translation>目前沒有子資料夾在伺服器上。</translation>
     </message>
     <message>
-        <location filename="../src/gui/selectivesyncdialog.cpp" line="307"/>
+        <location filename="../src/gui/selectivesyncdialog.cpp" line="309"/>
         <source>An error occurred while loading the list of sub folders.</source>
         <translation>列出子資料夾時出錯。</translation>
     </message>
@@ -5623,7 +5629,7 @@ A log file or directory specified on the command line overrides this setting.</s
         <translation>分享內容選單</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1311"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1313"/>
         <source>I shared something with you</source>
         <translation>我與你分享了檔案</translation>
     </message>
@@ -5757,8 +5763,8 @@ Server replied with error: %2</source>
         <translation>檔案操作</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1327"/>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1576"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1329"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1578"/>
         <source>Activity</source>
         <extracomment>Name of the Activity file action.</extracomment>
         <translation>活動紀錄</translation>
@@ -5769,17 +5775,17 @@ Server replied with error: %2</source>
         <translation>離開此分享</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1362"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1364"/>
         <source>Resharing this file is not allowed</source>
         <translation>此檔案不允許二次分享</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1362"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1364"/>
         <source>Resharing this folder is not allowed</source>
         <translation>不允許重新分享此資料夾</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1423"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1425"/>
         <source>Encrypt</source>
         <translation>加密</translation>
     </message>
@@ -5794,12 +5800,12 @@ Server replied with error: %2</source>
         <translation>解鎖檔案</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1453"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1455"/>
         <source>Locked by %1</source>
         <translation>被 %1 鎖上</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1457"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1459"/>
         <source>Expires in %1 minutes</source>
         <comment>remaining time before lock expires</comment>
         <translation><numerusform>%1 分鐘後過期</numerusform></translation>
@@ -5835,7 +5841,7 @@ Server replied with error: %2</source>
         <translation>移動並上傳...</translation>
     </message>
     <message>
-        <location filename="../src/gui/socketapi/socketapi.cpp" line="1629"/>
+        <location filename="../src/gui/socketapi/socketapi.cpp" line="1631"/>
         <source>Delete</source>
         <translation>刪除</translation>
     </message>
@@ -6150,7 +6156,7 @@ Server replied with error: %2</source>
         <location filename="../src/gui/activity/syncstatussummary.cpp" line="146"/>
         <location filename="../src/gui/activity/syncstatussummary.cpp" line="196"/>
         <location filename="../src/gui/activity/syncstatussummary.cpp" line="464"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="223"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="217"/>
         <source>Offline</source>
         <translation>離線</translation>
     </message>
@@ -6246,61 +6252,57 @@ Server replied with error: %2</source>
 <context>
     <name>OCC::Systray</name>
     <message>
-        <location filename="../src/gui/systray.cpp" line="153"/>
+        <location filename="../src/gui/systray.cpp" line="155"/>
         <source>Download</source>
         <extracomment>Name of the macOS notification category for file downloads.</extracomment>
         <translation>下載</translation>
     </message>
     <message>
-        <location filename="../src/gui/settingsdialog.cpp" line="165"/>
-        <location filename="../src/gui/systray.cpp" line="586"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="878"/>
-        <source>Add account</source>
-        <translation>新增帳戶</translation>
-    </message>
-    <message>
-        <location filename="../src/gui/systray.cpp" line="588"/>
+        <location filename="../src/gui/systray.cpp" line="573"/>
         <source>Open %1 Desktop</source>
         <comment>Open Nextcloud main window. Placeholer will be the application name. Please keep it.</comment>
         <translation>開啟 %1 桌面</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="591"/>
-        <location filename="../src/gui/systray.cpp" line="601"/>
+        <location filename="../src/gui/systray.cpp" line="576"/>
+        <location filename="../src/gui/systray.cpp" line="586"/>
         <source>Pause sync</source>
         <translation>暫停同步</translation>
     </message>
     <message>
+        <location filename="../src/gui/systray.cpp" line="577"/>
         <location filename="../src/gui/systray.cpp" line="592"/>
-        <location filename="../src/gui/systray.cpp" line="607"/>
         <source>Resume sync</source>
         <translation>繼續同步</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="593"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="916"/>
+        <location filename="../src/gui/settingsdialog.cpp" line="165"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="823"/>
+        <source>Add account</source>
+        <translation>新增帳戶</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="855"/>
         <source>Settings</source>
         <translation>設定</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="594"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="860"/>
         <source>Help</source>
         <translation>支援</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="595"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="867"/>
         <source>Exit %1</source>
         <translation>離開 %1</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="601"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="890"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="834"/>
         <source>Pause sync for all</source>
         <translation>暫停所有同步</translation>
     </message>
     <message>
-        <location filename="../src/gui/systray.cpp" line="607"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="890"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="834"/>
         <source>Resume sync for all</source>
         <translation>恢復所有同步</translation>
     </message>
@@ -7812,47 +7814,47 @@ Server replied with error: %2</source>
 <context>
     <name>TrayAccountPopup</name>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="596"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="524"/>
         <source>No apps available</source>
         <translation>沒有可用的應用程式</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="636"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="578"/>
         <source>Notifications</source>
         <translation>通知</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="660"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="613"/>
         <source>Open</source>
         <translation>開啟</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="673"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="624"/>
         <source>Recent activity</source>
         <translation>最近活動</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="680"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="631"/>
         <source>No recent activity</source>
         <translation>沒有最近活動</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="698"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="649"/>
         <source>More activity…</source>
         <translation>更多活動…</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="767"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="716"/>
         <source>Resolve: %1</source>
         <translation>解決：%1</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="774"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="723"/>
         <source>User status</source>
         <translation>使用者狀態</translation>
     </message>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="807"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="755"/>
         <source>Search</source>
         <translation>搜尋</translation>
     </message>
@@ -7860,8 +7862,8 @@ Server replied with error: %2</source>
 <context>
     <name>TrayFoldersMenuButton</name>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="737"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="790"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="688"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="738"/>
         <source>Local folder</source>
         <translation>本機資料夾</translation>
     </message>
@@ -7869,7 +7871,7 @@ Server replied with error: %2</source>
 <context>
     <name>TrayWindowHeader</name>
     <message>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="814"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="762"/>
         <source>Apps</source>
         <translation>應用程式</translation>
     </message>
@@ -8139,26 +8141,26 @@ Server replied with error: %2</source>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="99"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="213"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="225"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="207"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="219"/>
         <source>Online</source>
         <translation>在線</translation>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="108"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="215"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="209"/>
         <source>Away</source>
         <translation>離開</translation>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="118"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="217"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="211"/>
         <source>Busy</source>
         <translation>忙碌</translation>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="127"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="219"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="213"/>
         <source>Do not disturb</source>
         <translation>請勿打擾</translation>
     </message>
@@ -8169,7 +8171,7 @@ Server replied with error: %2</source>
     </message>
     <message>
         <location filename="../src/gui/UserStatusWindow.qml" line="139"/>
-        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="221"/>
+        <location filename="../src/gui/trayaccountpopup_qt.cpp" line="215"/>
         <source>Invisible</source>
         <translation>隱身</translation>
     </message>
@@ -8592,6 +8594,40 @@ This is a new, experimental mode. If you decide to use it, please report any iss
         <location filename="../src/gui/guiutility.cpp" line="162"/>
         <source>Stay safe</source>
         <translation>保持安全</translation>
+    </message>
+</context>
+<context>
+    <name>OCC::LogBrowser</name>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="38"/>
+        <source>Log Output</source>
+        <translation>記錄輸出</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="44"/>
+        <source>The client can write debug logs to a temporary folder. These logs are very helpful for diagnosing problems.
+Since log files can get large, the client will start a new one for each sync run and compress older ones. It will also delete log files after a couple of hours to avoid consuming too much disk space.
+If enabled, logs will be written to %1</source>
+        <translation>客戶端可以將 debug 日誌寫入臨時資料夾。這些日誌對於診斷問題非常有用。
+由於日誌文件會變大，客戶端將為每次同步運行啟動一個新檔案，並壓縮較舊的文件。幾個小時後，它還將刪除日誌文件，以避免佔用過多的磁盤空間 。
+如果啟用，日誌將被寫入 %1</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="58"/>
+        <source>Enable logging to temporary folder</source>
+        <translation>啟用記錄到暫存資料夾</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="73"/>
+        <source>This setting persists across client restarts.
+A log file or directory specified on the command line overrides this setting.</source>
+        <translation>此設定在用戶端重新啟動後仍然有效。
+在命令列中指定的記錄檔或目錄將覆蓋此設定。</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/logbrowser.cpp" line="80"/>
+        <source>Open folder</source>
+        <translation>開啟資料夾</translation>
     </message>
 </context>
 </TS>

@@ -84,6 +84,8 @@ final class ItemDeleteTests: NextcloudFileProviderKitTestCase {
             account: Self.account
         )
         targetMetadata.serverUrl = folderRemote.remotePath
+        targetMetadata.downloaded = true
+        targetMetadata.etag = "unchanged"
         targetMetadata.lock = true
         targetMetadata.lockOwner = Self.account.id
         targetMetadata.lockOwnerDisplayName = "Test User"
@@ -198,7 +200,7 @@ final class ItemDeleteTests: NextcloudFileProviderKitTestCase {
         rootItem.children = [remoteItem]
         let metadata = remoteItem.toItemMetadata(account: Self.account)
         Self.dbManager.addItemMetadata(metadata)
-        let abandoned = try XCTUnwrap(Self.dbManager.setStatusForItemMetadata(metadata, status: .uploading))
+        let abandoned = try XCTUnwrap(try Self.dbManager.beginContentUpload(ocId: metadata.ocId, destinationURL: metadata.remotePath(), baseVersion: Data(metadata.etag.utf8)))
         let item = Item(
             metadata: abandoned,
             parentItemIdentifier: .rootContainer,
@@ -585,7 +587,7 @@ final class ItemDeleteTests: NextcloudFileProviderKitTestCase {
         XCTAssertNil(error)
         XCTAssertTrue(rootItem.children.contains { $0.identifier == remoteBundle.identifier })
         XCTAssertEqual(Self.dbManager.itemMetadata(ocId: metadata.ocId)?.deleted, true)
-        XCTAssertFalse(Self.dbManager.isItemExcludedFromSync(ocId: metadata.ocId))
+        XCTAssertFalse(try Self.dbManager.excludedFromSyncMarkerExists(ocId: metadata.ocId))
 
         let read = await Enumerator.readServerUrl(rootItem.remotePath, account: Self.account, remoteInterface: remoteInterface, dbManager: Self.dbManager, log: FileProviderLogMock())
         XCTAssertNil(read.error)
@@ -942,14 +944,33 @@ final class ItemDeleteTests: NextcloudFileProviderKitTestCase {
         XCTAssertTrue(rootItem.children.contains { $0.identifier == remoteFile.identifier })
     }
 
-    func testDeleteLockFileUnlocksTargetFile() async {
+    private func deleteLockFile(_ item: Item, targetID: String) async -> (error: Error?, notifiedLocks: [Bool?]) {
+        let states = OSAllocatedUnfairLock(initialState: [Bool?]())
+        let notifier = MockChangeNotificationInterface {
+            let locked = Self.dbManager.itemMetadata(ocId: targetID)?.lock
+            states.withLock { $0.append(locked) }
+        }
+        let error = await item.delete(dbManager: Self.dbManager, changeNotifier: notifier)
+        return (error, states.withLock { $0 })
+    }
+
+    func testDeleteLockFileUnlocksTargetFile() async throws {
         let remoteInterface = MockRemoteInterface(account: Self.account, rootItem: rootItem)
         let scenario = makeLockFileDeletionScenario(
             targetFileName: "MyDoc.odt",
             remoteInterface: remoteInterface
         )
 
-        let error = await scenario.lockItem.delete(dbManager: Self.dbManager)
+        let targetID = scenario.targetMetadata.ocId
+        let before = try XCTUnwrap(Self.dbManager.itemMetadata(ocId: targetID))
+        XCTAssertTrue(before.lock)
+        XCTAssertTrue(Self.dbManager.markReported([before]))
+        let anchor = before.syncTime
+        let previous = try XCTUnwrap(Self.dbManager.pendingWorkingSetChanges(since: anchor))
+        XCTAssertFalse(previous.updated.contains { $0.ocId == targetID })
+
+        let (error, notifiedLocks) = await deleteLockFile(scenario.lockItem, targetID: targetID)
+        XCTAssertEqual(notifiedLocks, [false])
 
         XCTAssertEqual(
             Self.dbManager.itemMetadata(ocId: scenario.lockFileMetadata.ocId)?.deleted,
@@ -960,6 +981,12 @@ final class ItemDeleteTests: NextcloudFileProviderKitTestCase {
             scenario.targetRemote.locked,
             "Expected the target file to be unlocked after lock file deletion"
         )
+
+        let pending = try XCTUnwrap(Self.dbManager.pendingWorkingSetChanges(since: anchor))
+        let updated = try XCTUnwrap(pending.updated.first { $0.ocId == targetID })
+        XCTAssertFalse(updated.lock)
+        XCTAssertEqual(updated.etag, before.etag)
+        XCTAssertGreaterThan(updated.syncTime, anchor)
     }
 
     func testDeleteLockFileTreatsPreconditionFailureAsAlreadyUnlocked() async throws {
@@ -973,7 +1000,8 @@ final class ItemDeleteTests: NextcloudFileProviderKitTestCase {
             remoteInterface: remoteInterface
         )
 
-        let error = await scenario.lockItem.delete(dbManager: Self.dbManager)
+        let (error, notifiedLocks) = await deleteLockFile(scenario.lockItem, targetID: scenario.targetMetadata.ocId)
+        XCTAssertEqual(notifiedLocks, [false])
 
         XCTAssertNil(error)
         XCTAssertEqual(
@@ -1001,7 +1029,10 @@ final class ItemDeleteTests: NextcloudFileProviderKitTestCase {
             remoteInterface: remoteInterface
         )
 
-        let error = await scenario.lockItem.delete(dbManager: Self.dbManager)
+        let before = try XCTUnwrap(Self.dbManager.itemMetadata(ocId: scenario.targetMetadata.ocId))
+
+        let (error, notifiedLocks) = await deleteLockFile(scenario.lockItem, targetID: scenario.targetMetadata.ocId)
+        XCTAssertTrue(notifiedLocks.isEmpty)
 
         XCTAssertNotNil(error)
         XCTAssertEqual(
@@ -1011,6 +1042,7 @@ final class ItemDeleteTests: NextcloudFileProviderKitTestCase {
         let targetMetadata = try XCTUnwrap(
             Self.dbManager.itemMetadata(ocId: scenario.targetMetadata.ocId)
         )
+        XCTAssertEqual(targetMetadata.syncTime, before.syncTime)
         XCTAssertTrue(targetMetadata.lock)
         XCTAssertEqual(targetMetadata.lockToken, "opaquelocktoken:test-token")
     }
@@ -1138,6 +1170,7 @@ final class ItemDeleteTests: NextcloudFileProviderKitTestCase {
             ocId: targetRemote.identifier, fileName: targetFileName, account: Self.account
         )
         targetMetadata.serverUrl += "/folder"
+        targetMetadata.lock = true
         Self.dbManager.addItemMetadata(targetMetadata)
 
         let lockFileName = "~MyDoc~0kjyv(.idlk"
@@ -1156,7 +1189,8 @@ final class ItemDeleteTests: NextcloudFileProviderKitTestCase {
             dbManager: Self.dbManager
         )
 
-        let error = await lockItem.delete(dbManager: Self.dbManager)
+        let (error, notifiedLocks) = await deleteLockFile(lockItem, targetID: targetMetadata.ocId)
+        XCTAssertEqual(notifiedLocks, [false])
         XCTAssertEqual(Self.dbManager.itemMetadata(ocId: lockFileMetadata.ocId)?.deleted, true)
         XCTAssertNil(error)
         XCTAssertFalse(
@@ -1368,7 +1402,7 @@ struct ItemDeleteDAVRequestTests {
     }
 
     @Test(arguments: [502, 504, NSURLErrorCannotFindHost, NSURLErrorDNSLookupFailed], DeletionFailure.allCases)
-    func retriesTransientDeletionFailure(_ code: Int, operation: DeletionFailure) async {
+    func retriesTransientDeletionFailure(_ code: Int, operation: DeletionFailure) async throws {
         let root = MockRemoteItem.rootItem(account: account)
         let trash = MockRemoteItem.rootTrashItem(account: account)
         let remote = MockRemoteInterface(account: account, rootItem: root, rootTrashItem: trash)
@@ -1401,7 +1435,7 @@ struct ItemDeleteDAVRequestTests {
         }
         #expect(remote.lastDeleteRemotePath == (operation == .excludedRenameLookup ? nil : cached.remotePath()))
         #expect(manager.itemMetadata(ocId: cached.ocId)?.deleted == false)
-        #expect(!manager.isItemExcludedFromSync(ocId: cached.ocId))
+        #expect(try !manager.excludedFromSyncMarkerExists(ocId: cached.ocId))
         #expect((error as? NSFileProviderError)?.code == .serverUnreachable)
     }
 
@@ -1416,7 +1450,7 @@ struct ItemDeleteDAVRequestTests {
     }
 
     @Test(arguments: ExcludedRename.allCases)
-    func renameToExcludedName(_ scenario: ExcludedRename) async {
+    func renameToExcludedName(_ scenario: ExcludedRename) async throws {
         let root = MockRemoteItem.rootItem(account: account)
         let trash = MockRemoteItem.rootTrashItem(account: account)
         let remote = MockRemoteInterface(account: account, rootItem: root, rootTrashItem: trash)
@@ -1473,7 +1507,7 @@ struct ItemDeleteDAVRequestTests {
         let shouldSendDelete = scenario == .success || scenario == .changed || scenario == .precondition
         #expect(remote.lastDeleteRemotePath == (shouldSendDelete ? cached.remotePath() : nil))
         #expect(remote.lastDeleteIfMatchHeader == (shouldSendDelete ? "\"same-version\"" : nil))
-        #expect(manager.isItemExcludedFromSync(ocId: cached.ocId) == completed)
+        #expect(try manager.excludedFromSyncMarkerExists(ocId: cached.ocId) == completed)
         #expect(root.children.isEmpty == completed)
         #expect(manager.remoteFileChunks(uploadId: chunk.remoteChunkStoreFolderName)?.count == (completed ? 0 : 1))
         if completed {

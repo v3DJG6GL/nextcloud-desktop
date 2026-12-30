@@ -347,6 +347,68 @@ public extension Item {
         return (file, response?.data, .success)
     }
 
+    /// Whether nothing is at the item's path on the server and a search finds no file with its file ID in the account.
+    private func serverFileIsGone(progress: Progress) async -> Bool {
+        await NetworkOperationCancellation(log: logger.log).run(progress: progress) { [self] cancellation in
+            let source = await readSourceFile(at: metadata.remotePath(), cancellation: cancellation, taskHandler: { _ in })
+            guard source.error.isNotFoundError else { return false }
+            return await searchConfirmsDeletion(cancellation: cancellation)
+        }
+    }
+
+    private func searchConfirmsDeletion(cancellation: NetworkOperationCancellation) async -> Bool {
+        guard let fileId = await serverFileId(cancellation: cancellation) else { return false }
+        let (_, file, responseData, error) = await remoteInterface.getFileFromFileIdAsync(
+            fileId: fileId,
+            link: nil,
+            account: account.ncKitAccount,
+            options: .init(),
+            taskHandler: { cancellation.register(task: $0) }
+        )
+        guard !cancellation.isCancelled, error == .success, responseData?.response?.statusCode == 207 else {
+            logger.info("Could not search the server for the file of a pending edit.", [.item: itemIdentifier, .error: error])
+            return false
+        }
+        guard file == nil else { return false }
+        // NextcloudKit reads a success reply which is no multistatus, such as a proxy's page or a truncated body, as a search without results.
+        guard Self.isEmptyMultistatus(responseData?.data) else {
+            logger.error("Could not read the reply to the search for the file of a pending edit.", [.item: itemIdentifier])
+            return false
+        }
+        return true
+    }
+
+    /// A search only confirms deletion when the multistatus is empty.
+    private static func isEmptyMultistatus(_ body: Data?) -> Bool {
+        let dav = "DAV:"
+        guard let body,
+              let root = try? XMLDocument(data: body, options: [.nodeLoadExternalEntitiesNever]).rootElement(),
+              root.localName == "multistatus",
+              root.uri == dav
+        else { return false }
+        return (root.children ?? []).allSatisfy { child in
+            if child.kind == .comment { return true }
+            return child.kind == .text && child.stringValue?.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty == true
+        }
+    }
+
+    /// The item's file ID on the server.
+    /// A file created on this Mac has none stored until a listing refreshes it. Its item ID is the zero-padded file ID followed by the server's instance ID, which can begin with digits, so the parent folder's IDs tell where the file ID ends.
+    private func serverFileId(cancellation: NetworkOperationCancellation) async -> String? {
+        guard metadata.fileId.isEmpty else { return metadata.fileId }
+        guard let parent = await readSourceFile(at: metadata.serverUrl, cancellation: cancellation, taskHandler: { _ in }).file,
+              let parentFileId = Int(parent.fileId)
+        else { return nil }
+        let paddedParentFileId = String(format: "%08ld", parentFileId)
+        guard parent.ocId.hasPrefix(paddedParentFileId) else { return nil }
+        let instanceId = parent.ocId.dropFirst(paddedParentFileId.count)
+        guard !instanceId.isEmpty,
+              metadata.ocId.hasSuffix(instanceId),
+              let fileId = Int(metadata.ocId.dropLast(instanceId.count))
+        else { return nil }
+        return String(fileId)
+    }
+
     private func recoverMove(
         from sourcePath: String,
         to destinationPath: String,
@@ -481,6 +543,10 @@ public extension Item {
             guard !cancellation.isCancelled else { return .unavailable }
             let source = await readSourceFile(at: remotePath, cancellation: cancellation, taskHandler: taskHandler)
             if source.error.isNotFoundError {
+                // Only an uncertain write has a base ETag. A confirmed upload may have been deleted afterwards.
+                if recovery?.editReceipt?.baseETag != nil, await searchConfirmsDeletion(cancellation: cancellation) {
+                    _ = dbManager.keepPendingUploadAsNewFileWhileModifying(pending)
+                }
                 return .relocated
             }
             guard let file = source.file else { return .unavailable }
@@ -523,6 +589,7 @@ public extension Item {
                 },
                 progressHandler: { _ in }
             )
+            // Compression can change the ETag header, so a complete 200 answer to If-Match alone confirms the version.
             let completeDownloadStatus = 200
             guard !cancellation.isCancelled,
                   downloadError == .success,
@@ -530,9 +597,6 @@ public extension Item {
                   httpResponse.statusCode == completeDownloadStatus,
                   httpResponse.value(forHTTPHeaderField: "Content-Range") == nil
             else { return .unavailable }
-            if let responseETag = httpResponse.value(forHTTPHeaderField: "ETag"), !responseETag.utf8.elementsEqual(ifMatch.utf8) {
-                return .unavailable
-            }
 
             do {
                 let contents = try Self.uploadDigest(at: temporaryFile, isCancelled: { cancellation.isCancelled })
@@ -823,7 +887,11 @@ public extension Item {
             log: logger.log,
             taskHandler: registerTask,
             progressHandler: { $0.copyCurrentStateToProgress(progress) },
-            destinationWriteStartHandler: { [metadata] in
+            destinationWriteStartHandler: { [metadata, parentItemIdentifier] in
+                // A listing can replace the parent while the chunks are in flight.
+                if isConflictCopy, dbManager.parentItemIdentifierFromMetadata(metadata) != parentItemIdentifier {
+                    throw NKError.staleRemoteRead
+                }
                 let session = try dbManager.markUploadDestinationStarted(metadata, at: remotePath, editReceipt: pendingEdit)
                 destinationSession.withLock { $0 = session }
             }
@@ -1223,6 +1291,17 @@ public extension Item {
         let firstSyncUpload = changedFields.contains(.contents)
             && baseVersion.contentVersion == NSFileProviderItemVersion.beforeFirstSyncComponent
             && modifiedItem.metadata.uploadRecovery == nil
+
+        // A listing cannot reconcile an edit whose server file is gone. As a conflict copy under its own name, the edit uploads as a new file on the next attempt.
+        if changedFields.contains(.contents),
+           modifiedItem.metadata.requiresUploadListing,
+           await modifiedItem.serverFileIsGone(progress: progress),
+           dbManager.keepPendingUploadAsNewFileWhileModifying(modifiedItem.metadata)
+        {
+            logger.info("Keeping the edit of a file the server no longer has as a new file.", [.item: modifiedItem.itemIdentifier, .name: modifiedItem.filename])
+            modifiedItem.signalUploadReconciliation(for: domain)
+            return (nil, Self.uploadVerificationRetryError(progress: progress))
+        }
 
         if changedFields.contains(.contents),
            changedFields.contains(.filename)
